@@ -1,0 +1,229 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.ToolMain {
+    padding: 5px 20px;
+}
+
+.ToolMain p {
+    font-size: 14px;
+}
+
+.Wrapper {
+    border: 1px solid var(--borderColor);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-width: 768px) {
+    .textareaBox {
+        width: 100%;
+    }
+
+    .formatBtnsSelect {
+        display: block !important;
+    }
+
+    .formatBtns {
+        display: none;
+    }
+}
+
+.textarea .text {
+    font-size: 0.8rem;
+    font-weight: bold;
+    background-color: #F6F8FA;
+    border-radius: 0;
+    resize: none;
+    border: 1px solid var(--borderColor);
+    border-bottom: transparent;
+}
+
+.text:focus {
+    box-shadow: 0 0 0 0 white;
+}
+
+form {
+    position: relative;
+}
+
+::placeholder {
+    font-size: 15px;
+    font-weight: bold;
+    color: #DDDDDD !important;
+}
+
+.btnsWrapper {
+    background: #F6F8FA;
+    border-bottom: 1px solid var(--borderColor);
+    border-left: 1px solid var(--borderColor);
+    border-right: 1px solid var(--borderColor);
+}
+
+.WordInfoBox {
+    display: flex !important;
+    justify-content: space-between;
+    margin: 0 10px;
+}
+
+.WordInfoBox div {
+    width: fit-content;
+    font-size: 14px;
+}
+
+.formatBtnsSelect {
+    display: none;
+}
+
+.formatBtnsSelect select {
+    border-radius: 0px;
+    border: none;
+    border-bottom: 2px solid var(--borderColor);
+}
+
+.formatBtns {
+    border: 1px solid var(--borderColor);
+}
+
+.formatBtns button {
+    background-color: white;
+    background-position: 8%;
+    text-align: left;
+    color: rgb(80, 79, 79);
+    border: 1px solid var(--borderColor);
+    padding: 10px 0px;
+    padding-left: 45px;
+    padding-right: 2.5rem;
+    font-size: 13px;
+    min-width: 100%;
+}
+
+.revBtn {
+    background: url("https://smallseotools.com/webimages/reverse-text-rtg.svg") no-repeat;
+}
+
+.revBtn.blueColor {
+    background-image: url("https://smallseotools.com/webimages/dark_icons/reverse-text-rtg.svg") !important;
+    background-position: 8% !important;
+    background-repeat: no-repeat !important;
+}
+
+.revBtn:hover {
+    background: url("https://smallseotools.com/webimages/dark_icons/reverse-text-rtg.svg") no-repeat;
+    background-position: 8%;
+}
+
+.revWBtn {
+    background: url("https://smallseotools.com/webimages/reverse-text-rtg.svg") no-repeat;
+}
+
+.revWBtn.blueColor {
+    background-image: url("https://smallseotools.com/webimages/dark_icons/reverse-text-rtg.svg") !important;
+    background-position: 8% !important;
+    background-repeat: no-repeat !important;
+}
+
+.revWBtn:hover {
+    background: url("https://smallseotools.com/webimages/dark_icons/reverse-text-rtg.svg") no-repeat;
+    background-position: 8%;
+}
+
+.flipBtn {
+    background: url("https://smallseotools.com/webimages/flip-text-rtg.svg") no-repeat;
+}
+
+.flipBtn.blueColor {
+    background-image: url("https://smallseotools.com/webimages/dark_icons/flip-text-rtg.svg") !important;
+    background-position: 8% !important;
+    background-repeat: no-repeat !important;
+}
+
+.flipBtn:hover {
+    background: url("https://smallseotools.com/webimages/dark_icons/flip-text-rtg.svg") no-repeat;
+    background-position: 8%;
+}
+
+.flipWBtn {
+    background: url("https://smallseotools.com/webimages/flip-wording-rtg.svg") no-repeat;
+}
+
+.flipWBtn.blueColor {
+    background-image: url("https://smallseotools.com/webimages/dark_icons/flip-wording-rtg.svg") !important;
+    background-position: 8% !important;
+    background-repeat: no-repeat !important;
+}
+
+.flipWBtn:hover {
+    background: url("https://smallseotools.com/webimages/dark_icons/flip-wording-rtg.svg") no-repeat;
+    background-position: 8%;
+}
+
+
+.UpDownBtn {
+    background: url("https://smallseotools.com/webimages/upside-down-rtg.svg") no-repeat;
+}
+
+.UpDownBtn.blueColor {
+    background-image: url("https://smallseotools.com/webimages/dark_icons/flip-wording-rtg.svg") !important;
+    background-position: 8% !important;
+    background-repeat: no-repeat !important;
+}
+
+.UpDownBtn:hover {
+    background: url("https://smallseotools.com/webimages/dark_icons/upside-down-rtg.svg") no-repeat;
+    background-position: 8%;
+}
+
+.formatBtns button:hover {
+    background-color: var(--btnsColor);
+    color: white;
+}
+
+.uploadBtns button {
+    background-color: var(--btnsColor);
+    font-size: 15px;
+    color: white;
+    font-weight: bolder;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.countBtns button {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    margin: 5px 10px;
+    padding: 10px 20px;
+}
+
+/* Tool info */
+
+.ToolInfo p,
+.ToolInfo ul li {
+    font-size: 14px;
+    color: var(--paraColor);
+}
+
+
+.blueColor {
+    background: var(--btnsColor) !important;
+    color: white !important;
+}

@@ -1,0 +1,171 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.ParaMain p {
+    font-size: 14px;
+}
+
+.ToolMain {
+    border: 1px solid var(--borderColor);
+    background: #F6F8FA;
+}
+
+.Box {
+    background-color: white;
+    border: 2px dashed var(--borderColor);
+    box-shadow: 1px 1px 8px rgb(181, 181, 181);
+}
+
+.Box p {
+    font-size: 14px;
+    color: var(--paraColor);
+}
+
+.Box :nth-child(6) {
+    color: gray;
+}
+
+.countBtns button {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    margin: 5px 10px;
+    padding: 10px 20px;
+}
+
+.OrLines {
+    color: var(--paraColor);
+}
+
+.OrLines::before {
+    content: "";
+    position: absolute;
+    background: var(--borderColor);
+    width: 130px;
+    height: 1.3px;
+    top: 10px;
+    right: 32px;
+}
+
+.OrLines::after {
+    content: "";
+    position: absolute;
+    background: var(--borderColor);
+    width: 130px;
+    height: 1.3px;
+    top: 10px;
+    left: 32px;
+}
+
+.uploadBtn {
+    padding: 5px 25px;
+    font-size: 13px;
+    color: white;
+    background-color: var(--btnsColor);
+    border: none;
+    cursor: pointer;
+}
+
+
+.uploadBtns {
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 1px solid #d2d3d3;
+    background-color: white;
+}
+
+.uploadBtns img {
+    width: 18px;
+}
+
+/* other tools */
+.othertoolBtnsBox {
+    margin-left: 2rem;
+}
+
+.othertoolBtnsBox :first-child button {
+    background: var(--btnsColor);
+    color: white;
+    padding: 7px;
+    border: none;
+}
+
+.othertoolBtns {
+    background-color: #F2F2F2;
+    border: none;
+    padding: 5px 10px;
+    font-size: 13px;
+    margin: 3px;
+    border-left: 4px solid var(--btnsColor);
+}
+
+.otherBtnBox {
+    border: 1px solid var(--borderColor);
+}
+
+
+/* Tool info */
+.ToolInfo h3 {
+    font-weight: bold;
+}
+
+.ToolInfo p,
+.ToolInfo ul li {
+    font-size: 14px;
+    color: var(--paraColor);
+    margin-bottom: 14px;
+}
+
+
+@media screen and (max-width: 768px) {
+    .countBtns button {
+        width: 250px;
+    }
+
+    .OrLines::before,
+    .OrLines::after {
+        width: 85px;
+    }
+}
+
+
+/* ----------------------------------------- RESULT STYLING ------------------------------------------- */
+
+.resultWrapper {
+    border: 1px solid var(--borderColor);
+    background: white;
+}
+
+.bod1 {
+    border: 1px solid var(--borderColor);
+}
+
+.toolBtn {
+    background-color: #E3E7ED;
+    padding: 10px !important;
+}
+
+.btns button {
+    background: white;
+    padding: 6px;
+    border: 1px solid var(--borderColor);
+    border-radius: 3px;
+}

@@ -1,0 +1,165 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+    padding-bottom: 20px;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.ToolMain {
+    padding: 5px 20px;
+}
+
+.ToolMain p {
+    font-size: 14px;
+    margin: 20px 0px;
+}
+
+.textarea .text {
+    font-size: 1rem;
+    background-color: #F6F8FA;
+    border-radius: 0;
+    border: 1px solid var(--borderColor);
+    resize: none;
+    border-bottom: transparent;
+}
+
+.text:focus {
+    box-shadow: 0 0 0 0 white;
+}
+
+form {
+    position: relative;
+}
+
+.text::placeholder {
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    top: 0;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    font-size: 5vh;
+    font-weight: 600;
+    color: #DDDDDD !important;
+}
+
+.btnsWrapper {
+    background: #F6F8FA;
+    border-bottom: 1px solid var(--borderColor);
+    border-left: 1px solid var(--borderColor);
+    border-right: 1px solid var(--borderColor);
+    padding-bottom: 5px;
+    padding-right: 5px;
+}
+
+.copyDownBtn {
+    background: url("https://smallseotools.com/webimages/ar_download.svg") center no-repeat;
+    background-size: 20px;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    padding: 8px;
+    margin: 0 1px;
+    border: 1px solid var(--borderColor);
+}
+
+.copyAllBtn {
+    background: url("https://smallseotools.com/webimages/ar_copy.svg") center no-repeat;
+    background-size: 20px;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    padding: 8px;
+    margin: 0 1px;
+    border: 1px solid var(--borderColor);
+}
+
+.copyDownBtn:hover {
+    background: url("https://smallseotools.com/webimages/ar_download_hover.svg") center no-repeat;
+    background-size: 20px;
+    background-color: var(--btnsColor);
+}
+
+.copyAllBtn:hover {
+    background: url("https://smallseotools.com/webimages/ar_copy_hover.svg") center no-repeat;
+    background-size: 20px;
+    background-color: var(--btnsColor);
+}
+
+.WordInfoBox {
+    display: flex !important;
+    justify-content: space-between;
+    margin: 0 10px;
+}
+
+.WordInfoBox div {
+    width: fit-content;
+    font-size: 14px;
+}
+
+.formatBtns {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+.formatBtns button {
+    background-color: #F6F8FA;
+    border: none;
+    color: black;
+    font-weight: 550;
+    font-size: 13px;
+    border-radius: 0;
+    padding: 10px;
+    margin: 2px;
+    width: 140px;
+}
+
+.formatBtns button:hover {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    border: 0px solid var(--borderColor);
+}
+
+.btnActive {
+    background-color: var(--btnsColor) !important;
+    color: white !important;
+}
+
+.mainBtns button {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    margin: 5px 10px;
+    padding: 10px 20px;
+}
+
+
+/* Tool info */
+.ToolInfo p,
+.ToolInfo ol li {
+    font-size: 14px;
+    color: var(--paraColor);
+}
+

@@ -1,0 +1,107 @@
+.ToolsPageWrapper {
+    padding: 1rem;
+    border: 1px solid #E3E7ED;
+    background: white;
+}
+
+.toolimgBox {
+    padding: 5px 14px;
+    border-radius: 9px;
+    box-shadow: 1px 1px 10px rgb(215, 213, 213);
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.toolName {
+    color: black;
+    font-size: 14px;
+}
+
+.Tool {
+    width: 150px;
+}
+
+.Tool:hover .toolimgBox {
+    background-color: #EEF1F5;
+}
+
+.Tool:hover .toolimgBox::before {
+    width: 70px;
+    height: 70px;
+    border-radius: 9px;
+    border: 2px solid #1E70B9;
+    transition: 1s;
+
+    border-right: 2px solid transparent !important;
+    border-bottom: 2px solid transparent !important;
+}
+
+.Tool .toolimgBox::before {
+
+    content: "";
+    width: 0;
+    height: 0;
+    background-color: transparent;
+    display: block;
+    transition: 1s;
+    border-radius: 9px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    border: 2px solid transparent;
+
+    border-right: 2px solid transparent !important;
+    border-bottom: 2px solid transparent !important;
+}
+
+.Tool:hover .toolimgBox::after {
+    width: 70px;
+    height: 70px;
+    border-radius: 9px;
+    border: 2px solid #1E70B9;
+    transition: 1s;
+
+    border-left: 2px solid transparent;
+    border-top: 2px solid transparent !important;
+}
+
+.Tool .toolimgBox::after {
+    content: "";
+    width: 0;
+    height: 0;
+    background-color: transparent;
+    display: block;
+    transition: 1s;
+    border-radius: 9px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    border: 2px solid transparent;
+
+    border-left: 2px solid transparent;
+    border-top: 2px solid transparent !important;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .toolimgBox {
+        box-shadow: none;
+        border: none;
+        display: none;
+    }
+
+    .Tool {
+        width: 140px;
+        margin: 2px;
+        background: #EFF2F5;
+        padding: 10px;
+        font-size: 12px;
+    }
+}

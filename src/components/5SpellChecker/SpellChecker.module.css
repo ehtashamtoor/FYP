@@ -1,0 +1,362 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.ToolMain {
+    padding: 5px 20px;
+}
+
+.ToolMain p {
+    font-size: 14px;
+}
+
+.textarea .text {
+    font-size: 1rem;
+    background-color: #F6F8FA;
+    border-radius: 0;
+    resize: none;
+    border: 1px solid var(--borderColor);
+    border-bottom: transparent;
+}
+
+.text:focus {
+    box-shadow: 0 0 0 0 white;
+}
+
+form {
+    position: relative;
+}
+
+.text::placeholder {
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    top: 0;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    font-size: 4.8vh;
+    font-weight: bold;
+    color: #DDDDDD !important;
+}
+
+.btnsWrapper {
+    background: #F6F8FA;
+    border-bottom: 1px solid var(--borderColor);
+    border-left: 1px solid var(--borderColor);
+    border-right: 1px solid var(--borderColor);
+}
+
+.uploadBtn {
+    background-color: var(--btnsColor);
+    color: white;
+    border-radius: 0;
+    padding: 3.3px 9px;
+    border: none;
+    cursor: pointer;
+}
+
+.uploadBtns {
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid #d2d3d3;
+    /* background-color: white; */
+    padding: 2px;
+}
+
+
+.WordInfoBox {
+    display: flex !important;
+    justify-content: space-between;
+    /* margin: 0 10px; */
+}
+
+.WordInfoBox div {
+    width: fit-content;
+    font-size: 14px;
+    /* font-weight: bold; */
+}
+
+.countBtns button {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    margin: 5px 10px;
+    padding: 10px 20px;
+}
+
+.beepingBtn {
+    box-shadow: 0 0 0 0 rgb(30, 112, 185, 0.7);
+    animation: beep 1s infinite;
+}
+
+
+@-webkit-keyframes beep {
+    0% {
+        -webkit-box-shadow: 0 0 0 0 rgb(30, 112, 185, 0.7);
+    }
+
+    70% {
+        -webkit-box-shadow: 0 0 0 10px rgb(30, 112, 185, 0);
+    }
+
+    100% {
+        -webkit-box-shadow: 0 0 0 0 rgb(30, 112, 185, 0);
+    }
+}
+
+@keyframes beep {
+    0% {
+        -moz-box-shadow: 0 0 0 0 rgb(30, 112, 185, 0.7);
+        box-shadow: 0 0 0 0 rgb(30, 112, 185, 0.7);
+    }
+
+    70% {
+        -moz-box-shadow: 0 0 0 10px rgb(30, 112, 185, 0);
+        box-shadow: 0 0 0 10px rgb(30, 112, 185, 0);
+    }
+
+    100% {
+        -moz-box-shadow: 0 0 0 0 rgb(30, 112, 185, 0);
+        box-shadow: 0 0 0 0 rgb(30, 112, 185, 0);
+    }
+}
+
+
+
+/* other tools */
+.othertoolBtnsBox {
+    margin-left: 2rem;
+}
+
+.othertoolBtnsBox :first-child button {
+    background: var(--btnsColor);
+    color: white;
+    padding: 7px;
+    border: none;
+}
+
+.othertoolBtns {
+    background-color: #F2F2F2 !important;
+    color: black !important;
+    border: none;
+    padding: 5px 10px;
+    font-size: 13px;
+    margin: 3px;
+    border-left: 4px solid var(--btnsColor) !important;
+}
+
+.othertoolBtnBox {
+    border: 1px solid var(--borderColor);
+}
+
+/* Tool info */
+
+.ToolInfo p,
+.ToolInfo ul li {
+    font-size: 14px;
+    color: var(--paraColor);
+    margin-bottom: 14px;
+}
+
+/* --------------------------------------------RESULT STYLES---------------------------------------- */
+
+.statsDiv {
+    margin: 2px;
+    width: 150px;
+    height: 40px;
+    font-size: 13px;
+    border: 1px solid var(--borderColor);
+}
+
+.Smistakes {
+    background-color: #E24040;
+    width: fit-content;
+    padding: 0 8px;
+    text-align: center;
+}
+
+.read_speak {
+    background-color: #F2F5F7;
+    border: 1px solid var(--borderColor);
+}
+
+
+.resultsWrapper {
+    border: 1px solid var(--borderColor);
+    background: white;
+}
+
+.results {
+    font-size: 15px;
+    min-height: 300px;
+}
+
+
+.speak_search {
+    width: 140px;
+    height: 36px;
+    font-size: 14px;
+    justify-content: space-evenly;
+    border: 1px solid var(--borderColor);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.speak_search_icon {
+    background-image: url("https://smallseotools.com/webimages/speak_search.svg");
+    width: 22px;
+    height: 22px;
+    background-size: contain;
+}
+
+.share_options {
+    border: 1px solid var(--borderColor);
+}
+
+.share_options_btns a {
+    background-color: #F2F5F7;
+    border: 1px solid #E3E7ED;
+    width: 45px;
+    height: 45px;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    margin: 4px;
+}
+
+.pc_tryagain {
+    background: url("https://smallseotools.com/webimages/ar_tryagain.svg") no-repeat center;
+}
+
+.pc_tryagain:hover {
+    background: url("https://smallseotools.com/webimages/ar_tryagain_hover.svg") no-repeat center;
+    background-color: var(--btnsColor);
+}
+
+.pc_print {
+    background: url("https://smallseotools.com/webimages/ar_print.svg") no-repeat center;
+    background-size: 20px;
+}
+
+.pc_print:hover {
+    background: url("https://smallseotools.com/webimages/ar_print_hover.svg") no-repeat center;
+    background-color: var(--btnsColor);
+}
+
+.pc_download {
+    background: url("https://smallseotools.com/webimages/ar_download.svg") no-repeat center;
+    background-size: 20px;
+}
+
+.pc_download:hover {
+    background: url("https://smallseotools.com/webimages/ar_download_hover.svg") no-repeat center;
+    background-color: var(--btnsColor);
+}
+
+.pc_copy {
+    background: url("https://smallseotools.com/webimages/ar_copy.svg") no-repeat center;
+    background-size: 20px;
+}
+
+.pc_copy:hover {
+    background: url("https://smallseotools.com/webimages/ar_copy_hover.svg") no-repeat center;
+    background-color: var(--btnsColor);
+}
+
+.further_process button {
+    min-width: 148px;
+    width: auto;
+    padding: 0.8rem 0;
+    margin: 0 4px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #000;
+    background-color: #f5f6f7;
+    border: 1px solid var(--borderColor);
+}
+
+.further_process button:hover {
+    background-color: var(--btnsColor);
+    color: white;
+}
+
+.blue {
+    color: #0000FF !important;
+}
+
+.red {
+    color: #E24040;
+    cursor: pointer;
+}
+
+.TooltipBox {
+    color: black;
+    background: white;
+    padding: 4px !important;
+    margin: 0 !important;
+    font-size: 12px;
+    text-align: left;
+}
+
+.origWordBox {
+    padding: 4px 0;
+}
+
+.suggestion {
+    cursor: pointer;
+}
+
+.origWordBox .BtnShape {
+    background: #F2F2F2;
+    padding: 2px;
+    margin-right: 5px;
+}
+
+.customWordBox button {
+    background: var(--btnsColor);
+    border: none;
+    color: white;
+    padding: 2px;
+    margin: 0 2px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+
+
+/* -------------------------------------media screen------------------------------------  */
+
+@media screen and (max-width: 768px) {
+    .speak_search {
+        width: fit-content;
+        padding: 8px;
+    }
+
+    .speak_search span {
+        display: none;
+    }
+
+    .further_process button {
+        margin: 6px;
+        width: 80vw;
+    }
+}

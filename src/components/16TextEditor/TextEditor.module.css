@@ -1,0 +1,246 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.ToolMain p {
+    font-size: 14px;
+}
+
+.editorWrapper {
+    border: 1px solid #ccc;
+    border-radius: 0;
+    box-shadow: none;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    overflow: hidden;
+    position: relative;
+    visibility: inherit !important;
+}
+
+.editorContainer {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.menusWrapper {
+    box-shadow: none;
+    transition: box-shadow .5s;
+}
+
+.menuBar {
+    background: url("data:image/svg+xml;charset=utf8,%3Csvg height='39px' viewBox='0 0 40 39px' width='40' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='0' y='38px' width='100' height='1' fill='%23cccccc'/%3E%3C/svg%3E") left 0 top 0 #fff;
+    background-color: #fff;
+    display: flex;
+    flex: 0 0 auto;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    padding: 0 4px 0 4px;
+}
+
+.menuBarBtns {
+    align-items: center;
+    background: 0 0;
+    border: 0;
+    border-radius: 3px;
+    box-shadow: none;
+    color: #222f3e;
+    display: flex;
+    flex: 0 0 auto;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    height: 34px;
+    justify-content: center;
+    margin: 2px 0 3px 0;
+    outline: 0;
+    overflow: hidden;
+    padding: 0 4px;
+    text-transform: none;
+    width: auto;
+}
+
+.toolbar {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 0;
+    background: #F4F6F9;
+}
+
+/* .toolbar  button{
+    border: none;
+    background: white;
+    padding: 6px;
+    border-radius: 2px;
+    height: 40px;
+} */
+.btnDisabled {
+    border: 0;
+    box-shadow: none;
+    color: rgba(34, 47, 62, .5);
+    cursor: not-allowed;
+}
+
+.btnDisabled svg {
+    fill: rgba(34, 47, 62, .5);
+}
+
+.tox_sidebar_wrap {
+    display: flex;
+    flex-direction: row;
+    flex-grow: 1;
+    min-height: 0;
+}
+
+.tox_edit_area {
+    display: flex;
+    flex: 1;
+    -ms-flex-preferred-size: auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.tox_edit_area iframe {
+    background-color: #fff;
+    border: 0;
+    box-sizing: border-box;
+    flex: 1;
+    -ms-flex-preferred-size: auto;
+    height: 100%;
+    position: absolute;
+    width: 100%;
+}
+
+.statusBar {
+    align-items: center;
+    background-color: #fff;
+    border-top: 1px solid #ccc;
+    color: rgba(34, 47, 62, .7);
+    display: flex;
+    flex: 0 0 auto;
+    font-size: 12px;
+    font-weight: 400;
+    height: 18px;
+    overflow: hidden;
+    padding: 0 8px;
+    position: relative;
+    text-transform: uppercase;
+}
+
+.statusBarContainer {
+    display: flex;
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+
+.statusBarPath {
+    display: flex;
+    flex: 1 1 auto;
+    margin-right: auto;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.statusBar_wordcount {
+    color: rgba(34, 47, 62, .7);
+    text-decoration: none;
+    border: none;
+    background: none !important;
+    font-size: 15px;
+}
+
+.statusBar_Resize {
+    align-items: flex-end;
+    align-self: stretch;
+    cursor: nwse-resize;
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: flex-end;
+    margin-left: auto;
+    margin-right: -8px;
+    padding-left: 1ch;
+}
+
+
+.countBtns button {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    font-size: 15px;
+    margin: 5px 4px;
+    padding: 10px 10px;
+    min-width: 160px;
+}
+
+@media screen and (max-width: 768px) {
+    .countBtns button {
+        width: 250px;
+    }
+}
+
+.fileDropMenu {
+    display: none;
+}
+
+.fileLabel:hover .fileDropMenu {
+    display: block;
+}
+
+.tooltiptext {
+    visibility: hidden;
+    position: absolute;
+    width: 120px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    border-radius: 6px;
+    z-index: 10;
+    opacity: 0;
+    transition: opacity .6s;
+}
+
+.tooltip_top {
+    bottom: 125%;
+    left: 50%;
+    margin-left: -60px;
+}
+
+.tooltip_top::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: black transparent transparent transparent;
+}
+
+.menuBarBtns:hover .tooltiptext {
+    visibility: visible !important;
+    opacity: 1 !important;
+}

@@ -1,0 +1,11 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+a, a:hover{
+    text-decoration: none;
+}
+.App{
+    background: #F5F7F9;
+    scroll-behavior: smooth;
+}

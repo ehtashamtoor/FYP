@@ -1,0 +1,29 @@
+{
+  "name": "text-analysis",
+  "version": "1.0.0",
+  "description": "Tools for text analysis used in Search Engine Optimization",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Ehtasham Toor",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/translate": "^7.0.5",
+    "body-parser": "^1.20.1",
+    "config": "^3.3.8",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "express": "^4.18.2",
+    "google-translate-api": "^2.3.0",
+    "mongoose": "^6.8.1",
+    "simple-spellchecker": "^1.0.2",
+    "spell-checker": "^0.0.26",
+    "upsidedown": "^0.0.5"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}

@@ -1,0 +1,164 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.ToolMain p {
+    font-size: 14px;
+}
+
+.textarea .text {
+    font-size: 1rem;
+    background-color: #F6F8FA;
+    border-radius: 0;
+    border: 1px solid var(--borderColor);
+    resize: none;
+    border-bottom: transparent;
+}
+
+.text:focus {
+    box-shadow: 0 0 0 0 white;
+}
+
+.text::placeholder {
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    top: 0;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    font-size: 5vh;
+    font-weight: bold;
+    color: #DDDDDD !important;
+}
+
+.btnsWrapper {
+    display: flex;
+    justify-content: flex-end;
+    background: #F6F8FA;
+    border-bottom: 1px solid var(--borderColor);
+    border-left: 1px solid var(--borderColor);
+    border-right: 1px solid var(--borderColor);
+}
+
+
+.MD5Btn button {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    margin: 5px 10px;
+    padding: 10px 30px;
+}
+
+.copyAllBtn {
+    background: url("https://smallseotools.com/webimages/md5_copy.svg") center center/cover no-repeat;
+    background-size: 15px;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    padding: 0 !important;
+    vertical-align: middle;
+    margin: 0 1px;
+    border: 1px solid var(--borderColor);
+}
+
+
+
+/* Tool info */
+.ToolInfo {
+    margin-left: 10px;
+    margin-right: 0 !important;
+}
+
+.ToolInfo h3 {
+    font-size: 21px;
+    font-weight: 550;
+}
+
+.ToolInfo p,
+.ToolInfo ul li {
+    font-size: 14px;
+    color: var(--paraColor);
+    margin-bottom: 14px;
+}
+
+
+
+
+/* ------------------------------RESULT STYLING----------------------------------- */
+
+.share_options {
+    font-size: 14px;
+}
+
+.bg_gray {
+    background: #F5F8FA;
+}
+
+.text_gray {
+    color: #212529;
+}
+
+.tool_btn {
+    background-color: #1E70B9;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    outline: none;
+    height: 46px;
+    min-width: 160px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .MD5Btn button {
+        width: 250px;
+    }
+
+    .tool_btn {
+        width: 60vw !important;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .copyBtnAppear {
+        border: 1px solid var(--borderColor) !important;
+        display: block !important;
+        float: right !important;
+    }
+
+    .copyBtnHide {
+        display: none !important;
+    }
+}
+
+@media screen and (max-width: 340px) {
+    .MD5Btn button {
+        width: fit-content;
+    }
+}
+
+
+
+
+.bod1 {
+    border: 1px solid var(--borderColor);
+}

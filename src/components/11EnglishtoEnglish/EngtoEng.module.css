@@ -1,0 +1,185 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.ToolMain {
+    padding: 5px 20px;
+}
+
+.ToolMain p {
+    font-size: 14px;
+}
+
+.textarea .text {
+    font-size: 1rem;
+    background-color: #F6F8FA;
+    border-radius: 0;
+    resize: none;
+    border: 1px solid var(--borderColor);
+    border-bottom: transparent;
+}
+
+.text:focus {
+    box-shadow: 0 0 0 0 white;
+}
+
+form {
+    position: relative;
+}
+
+.text::placeholder {
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    top: 0;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    font-size: 7vh !important;
+    font-weight: bold;
+    color: #DDDDDD !important;
+}
+
+.btnsWrapper {
+    background: #F6F8FA;
+    border-bottom: 1px solid var(--borderColor);
+    border-left: 1px solid var(--borderColor);
+    border-right: 1px solid var(--borderColor);
+}
+
+.uploadBtn {
+    background-color: var(--btnsColor);
+    color: white;
+    border-radius: 0;
+    padding: 3.3px 9px;
+    border: none;
+    cursor: pointer;
+}
+
+.uploadBtns {
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid #d2d3d3;
+    background-color: white;
+    padding: 2px;
+}
+
+
+.WordInfoBox {
+    display: flex !important;
+    justify-content: space-between;
+    margin: 0 10px;
+}
+
+.WordInfoBox div {
+    width: fit-content;
+    font-size: 14px;
+    /* font-weight: bold; */
+}
+
+.countBtns button {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    margin: 5px 10px;
+    padding: 10px 20px;
+}
+
+/* Tool info */
+
+.ToolInfo p,
+.ToolInfo ul li {
+    font-size: 14px;
+    color: var(--paraColor);
+    margin-bottom: 14px;
+}
+
+
+@media screen and (max-width: 768px) {
+    .uploadBtn span {
+        display: none;
+    }
+
+    .countBtns button {
+        width: 250px;
+        margin: 0 5px;
+    }
+}
+
+
+
+
+/* ----------------------------------- RESULT STYLING------------------------------------ */
+
+.share_options {
+    border: 1px solid var(--borderColor);
+}
+
+.or_combi {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.comb_res {
+    padding: 10px;
+    height: auto;
+    font-size: 13px;
+    overflow: auto;
+    border: 1px solid var(--borderColor);
+}
+
+.share_options_btns span {
+    background-color: #F2F5F7;
+    border: 1px solid #E3E7ED;
+    width: 45px;
+    height: 45px;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.ar_tryagain {
+    background: url("https://smallseotools.com/webimages/ar_tryagain.svg") no-repeat center;
+}
+
+.ar_tryagain:hover {
+    background: url("https://smallseotools.com/webimages/ar_tryagain_hover.svg") no-repeat center;
+    background-color: var(--btnsColor);
+}
+
+.ar_copy {
+    background: url("https://smallseotools.com/webimages/ar_copy.svg") no-repeat center;
+}
+
+.ar_copy:hover {
+    background: url("https://smallseotools.com/webimages/ar_copy_hover.svg") no-repeat center;
+    background-color: var(--btnsColor);
+}
+
+.ar_download {
+    background: url("https://smallseotools.com/webimages/ar_download.svg") no-repeat center;
+}
+
+.ar_download:hover {
+    background: url("https://smallseotools.com/webimages/ar_download_hover.svg") no-repeat center;
+    background-color: var(--btnsColor);
+}

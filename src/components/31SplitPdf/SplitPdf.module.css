@@ -1,0 +1,426 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+.tippy {
+    font-size: 0.75rem !important;
+    padding: 0 !important;
+}
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.ParaMain p {
+    font-size: 14px;
+}
+
+.ToolMain {
+    border: 1px solid var(--borderColor);
+    background: #F6F8FA;
+}
+
+.Box {
+    background-color: white;
+    border: 2px dashed var(--borderColor);
+    box-shadow: 1px 1px 8px rgb(181, 181, 181);
+}
+
+.Box p {
+    font-size: 14px;
+    color: var(--paraColor);
+}
+
+.Box :nth-child(6) {
+    color: gray;
+}
+
+.countBtns button {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    margin: 5px 10px;
+    padding: 10px 20px;
+}
+
+.OrLines {
+    color: var(--paraColor);
+}
+
+.OrLines::before {
+    content: "";
+    position: absolute;
+    background: var(--borderColor);
+    width: 130px;
+    height: 1.3px;
+    top: 10px;
+    right: 32px;
+}
+
+.OrLines::after {
+    content: "";
+    position: absolute;
+    background: var(--borderColor);
+    width: 130px;
+    height: 1.3px;
+    top: 10px;
+    left: 32px;
+}
+
+.uploadBtn {
+    padding: 5px 30px;
+    font-size: 13px;
+    color: white;
+    background-color: var(--btnsColor);
+    border: none;
+    cursor: pointer;
+}
+
+
+.uploadBtns {
+    width: 1.7rem;
+    height: 1.7rem;
+    border: 1px solid #d2d3d3;
+    background-color: white !important;
+}
+
+.uploadBtns img {
+    width: 18px;
+}
+
+/* Tool info */
+.ToolInfo h3,
+h4,
+h2 {
+    color: #222;
+}
+
+.ToolInfo ul li {
+    color: #222;
+}
+
+.ToolInfo p,
+.ToolInfo ul li {
+    font-size: 14px;
+    color: var(--paraColor);
+    margin-bottom: 14px;
+}
+
+.ToolInfo ol li {
+    font-size: 14px;
+    color: var(--paraColor);
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .countBtns button {
+        width: 250px;
+    }
+
+    .OrLines::before,
+    .OrLines::after {
+        width: 85px;
+    }
+}
+
+
+
+.resultWrapper {
+    background: #F6F8FA;
+    /* border: 1px solid #E3E7ED; */
+    position: relative;
+    min-height: 260px;
+}
+
+.top_uploading {
+    background-color: #E4E9ED;
+    border: 1px solid #E3E7ED;
+}
+
+.more_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ea5050;
+    font-weight: 700;
+    font-size: 17px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #E3E7ED;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+}
+
+.aca_add_btn {
+    position: relative;
+}
+
+.aca_files_count {
+    position: absolute;
+    left: -13px;
+    top: -5px;
+    border-radius: 50rem !important;
+}
+
+.badge {
+    color: #fff;
+    background-color: #343a40;
+    display: inline-block;
+    padding: 0.25em 0.4em;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: 0.25rem;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+
+.rang_heading {
+    height: 45px;
+    background: #EBEEF1;
+    border: 1px solid #E9E9E9;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.pdf_inph {
+    font-size: 13px;
+    font-weight: 600;
+    color: #505050;
+}
+
+.splitPages{
+    font-size: 14px;
+    font-weight: bold;
+}
+.dpdf_img {
+    width: 124px;
+    position: relative;
+    border: 1px solid #707070;
+}
+
+.img_upload_area {
+    padding: 35px 0px;
+}
+
+.img_box {
+    width: 180px;
+    margin: 5px 0px;
+    position: relative;
+}
+
+.img_box:hover .remove_img {
+    display: block;
+}
+
+.img_box1 span {
+    font-size: 12px !important;
+    color: #798593;
+}
+
+.img_box2 {
+    height: 164px;
+}
+
+.img_upload_area .img_box span {
+    font-size: 14px;
+    color: #505050;
+}
+
+.text_truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.remove_img {
+    width: 25px;
+    position: absolute;
+    top: 3px;
+    right: 15px;
+    cursor: pointer;
+    display: none;
+    vertical-align: middle;
+    border-style: none;
+}
+
+.options_col {
+    min-height: 332px;
+    border-radius: 0 0 5px 5px;
+}
+
+.nav_tabs {
+    border-bottom: 1px solid #dee2e6;
+}
+
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+}
+
+.pdf_tabs .nav_link {
+    height: 46px;
+    font-size: 14px;
+    font-weight: 600;
+    background: #fff;
+    color: #222;
+    border: 1px solid #E9E9E9;
+}
+
+.pdf_tabs .nav_link.active {
+    color: #fff;
+    background-color: #EA5050 !important;
+    border: none;
+}
+
+.rang_heading1{
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.tab_content>.tab_pane.active {
+    display: block;
+}
+
+.tab_content>.tab_pane {
+    display: none;
+}
+
+
+.text_muted {
+    color: #6c757d !important;
+}
+
+.delete_range {
+    position: absolute;
+    top: 6px;
+    right: 4px;
+    cursor: pointer;
+}
+
+.bod1 {
+    border: 1px solid var(--borderColor);
+}
+
+
+/* ----------------------------------------- RESULT STYLING ------------------------------------------- */
+
+.resultBox {
+    background: #F6F8FA;
+    border: none;
+    position: relative;
+    min-height: 260px;
+}
+
+.tool_btn {
+    background-color: #1E70B9;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    outline: none;
+    height: 46px;
+    min-width: 160px;
+}
+
+.img_tryagain {
+    background: url("https://smallseotools.com/webimages/img_tryagain.svg") no-repeat center;
+}
+
+
+.progress_bar_pdf {
+    background: #fff;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    border: 1px solid #e3e7ed;
+    margin-top: 3px;
+}
+
+.name {
+    width: 80%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.bottom_bar {
+    position: absolute;
+    height: 4px;
+    background: #1e70b9;
+    bottom: 0px;
+    left: 0px;
+}
+
+
+
+
+.tool_heading {
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+}
+
+.tool_inp_style {
+    height: 48px;
+    border: 1px solid #E3E7ED;
+    color: #202020;
+    font-weight: 700;
+    background-clip: border-box;
+}
+
+.tool_inp_style::placeholder {
+    font-size: 13px;
+    color: #dcd7d7 !important;
+}
+
+.toggle_password {
+    max-width: 48px;
+    width: 48px;
+    height: 48px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url("https://smallseotools.com/webimages/password_str1.svg");
+    z-index: 3;
+}
+
+.pass_check_btn {
+    background: #1E70B9 !important;
+    max-width: 60px;
+    color: #fff !important;
+    border: 1px solid #E3E7ED;
+    font-weight: 700;
+    background-clip: border-box;
+}
+
+
+.textRight {
+    text-align: right;
+}
+.textLeft {
+    text-align: left;
+}

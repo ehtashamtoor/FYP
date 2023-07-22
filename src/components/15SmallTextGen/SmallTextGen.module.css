@@ -1,0 +1,160 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.ToolMain {
+    padding: 5px 20px;
+}
+
+.ToolMain p {
+    font-size: 14px;
+}
+
+.textareaBox {
+    width: 33vw;
+    margin: 0 6px;
+}
+
+.textarea .text {
+    font-size: 1rem;
+    background-color: #F6F8FA;
+    border-radius: 0;
+    resize: none;
+    border: 1px solid var(--borderColor);
+    border-bottom: transparent;
+}
+
+.text:focus {
+    box-shadow: 0 0 0 0 white;
+}
+
+form {
+    position: relative;
+}
+
+.text::placeholder {
+    font-size: 15px;
+    font-weight: bold;
+    color: #DDDDDD !important;
+}
+
+.btnsWrapper {
+    background: #F6F8FA;
+    border-bottom: 1px solid var(--borderColor);
+    border-left: 1px solid var(--borderColor);
+    border-right: 1px solid var(--borderColor);
+}
+
+.uploadBtn {
+    background-color: var(--btnsColor);
+    color: white;
+    border-radius: 0;
+    padding: 3.3px 9px;
+    border: none;
+    cursor: pointer;
+}
+
+.WordInfoBox {
+    display: flex !important;
+    justify-content: space-between;
+    margin: 0 10px;
+}
+
+.WordInfoBox div {
+    width: fit-content;
+    font-size: 14px;
+}
+
+.formatBtns button {
+    background-color: white;
+    color: var(--btnsColor);
+    border: 1px solid var(--btnsColor);
+    border-radius: 0;
+    margin: 5px 6px;
+    padding: 10px 0px;
+    font-size: 15px;
+    min-width: 130px;
+}
+
+.formatBtns button:hover {
+    background-color: var(--btnsColor);
+    color: white;
+}
+
+.countBtns button {
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    width: 200px;
+    margin: 5px 10px;
+    padding: 10px 20px;
+}
+
+/* Tool info */
+
+.ToolInfo p,
+.ToolInfo ul li {
+    font-size: 14px;
+    color: var(--paraColor);
+}
+
+@media screen and (max-width: 768px) {
+    .textareaBox {
+        width: 100%;
+    }
+
+    .uploadBtn span {
+        display: none;
+    }
+
+    .countBtns button {
+        width: 70vw;
+    }
+
+    .formatBtns button {
+        width: 200px;
+    }
+}
+
+.lowercase{
+    text-transform: lowercase;
+}
+
+
+.blueColor {
+    background: var(--btnsColor) !important;
+    color: white !important;
+}
+
+.upperCase {
+    text-transform: uppercase;
+}
+
+.bold {
+    font-weight: bold !important;
+}
+
+.smallText {
+    font-size: 10px !important;
+}
+
+.font {
+    font-size: 13.5px !important;
+}

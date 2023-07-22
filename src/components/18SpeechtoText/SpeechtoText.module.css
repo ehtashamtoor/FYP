@@ -1,0 +1,176 @@
+:root {
+    --btnsColor: #1E70B9;
+    --paraColor: #505050;
+    --borderColor: #E3E7ED;
+}
+
+.toolWrapper {
+    background-color: white;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.Heading {
+    border-bottom: 1px solid var(--borderColor);
+}
+
+.Heading h4 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.ToolMain {
+    padding: 5px 20px;
+}
+
+.ToolMain p {
+    font-size: 14px;
+}
+
+.mainArea {
+    background-color: #F6F8FA;
+    border: 1px solid var(--borderColor);
+}
+
+.select {
+    min-width: 28%;
+    height: 31px;
+    background: white;
+    border: 1px solid #d3d3d3;
+}
+
+
+.mainBtns button {
+    min-width: 20%;
+    background-color: var(--btnsColor);
+    border: none;
+    color: white;
+    border-radius: 0;
+    margin: 5px 10px;
+    padding: 10px 20px;
+}
+
+
+
+/* Tool info */
+
+.ToolInfo p,
+.ToolInfo ul li {
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--paraColor);
+}
+
+@media screen and (max-width: 768px) {
+    .mainBtns button {
+        width: 250px;
+    }
+}
+
+
+
+
+
+
+/* ---------------------------------------RESULT STYLING -----------------------------------------*/
+
+.bod1 {
+    border: 1px solid var(--borderColor);
+}
+
+.p_item {
+    background: #F6F8FA;
+    margin-left: 8px;
+    border: 1px solid #E3E7ED;
+    font-weight: 500;
+    font-size: 14px;
+    height: 31px;
+    cursor: pointer;
+    padding: 0 3px;
+}
+
+.p_item:hover {
+    background: #DADBDB;
+}
+
+.down_icon {
+    padding-right: 8px;
+    width: 25px;
+}
+
+.spt_copy {
+    padding-right: 6px;
+    width: fit-content;
+}
+
+.spt_actionBtn {
+    padding: 0 7px;
+    width: 93%;
+}
+
+hr {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.4);
+}
+
+.result {
+    padding: 0px 15px;
+    font-size: 14px;
+    border: none;
+    height: 310px;
+    overflow: auto;
+    margin-bottom: 5px;
+    text-align: left;
+    color: #505050;
+}
+
+.start_stop_recording {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #F6F8FA;
+    border: 1px solid #E3E7ED;
+    border-radius: 7px;
+    padding: 8px 20px;
+}
+
+.f18{
+    font-size: 18px;
+}
+
+.recording{
+    color: #DB2A2A;
+}
+
+.ss_recording{
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    border-radius: 50px;
+}
+
+.btn_paused{
+    background-color: #39C281 !important;
+    border: 0 !important;
+}
+
+.paused_icon{
+    width: 0;
+    height: 0;
+    border-top: 8px solid transparent;
+    border-left: 14px solid white;
+    border-bottom: 8px solid transparent;
+}
+
+.status_icon{
+    margin-right: 8px;
+}
+
+
+@media screen and (max-width: 768px) {
+    .p_item{
+        height: 25px;
+        width: auto;
+    }
+}
