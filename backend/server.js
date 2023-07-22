@@ -1,38 +1,36 @@
-
 const express = require("express");
-const wordCounter = require('./routers/4WordCountRoute')
-const Md5Gen = require('./routers/7Md5Gen')
-const EngtoEng = require('./routers/11EngtoEngRoute')
-const smallText = require('./routers/15SmallTextRoute')
-const reverseText = require('./routers/17ReverseTextRoute')
-const SpellChecker = require('./routers/5SpellCheckRoute')
+const wordCounter = require("./routers/4WordCountRoute");
+const Md5Gen = require("./routers/7Md5Gen");
+const EngtoEng = require("./routers/11EngtoEngRoute");
+const smallText = require("./routers/15SmallTextRoute");
+const reverseText = require("./routers/17ReverseTextRoute");
+const SpellChecker = require("./routers/5SpellCheckRoute");
 
 // const connectDB = require('./config/db')
 
 const app = express();
-let cors = require('cors')
-app.use(cors())
-app.use(express.json())
+let cors = require("cors");
+app.use(cors());
+app.use(express.json());
 
 // ///////////////////////  connect Database
 // connectDB();
 
-app.get('/', (req, res) => {
-    res.send('<h3>Server at Home</h3>')
-    console.log("Server at Home");
-})
+app.get("/", (req, res) => {
+  res.send("<h3>Server at Home</h3>");
+  console.log("Server at Home");
+});
 
+app.use("/wordcounter", wordCounter);
+app.use("/md5", Md5Gen);
 
-app.use('/wordcounter', wordCounter)
-app.use('/md5', Md5Gen)
-
-app.use('/engtoeng', EngtoEng);
-app.use('/smallText', smallText);
-app.use('/reverseText', reverseText);
-app.use('/spellChecker', SpellChecker);
+app.use("/engtoeng", EngtoEng);
+app.use("/smallText", smallText);
+app.use("/reverseText", reverseText);
+app.use("/spellChecker", SpellChecker);
 
 const port = process.env.PORT || 5000;
 
 app.listen(port, () => {
-    console.log(`server running on port ${port}`);
-})
+  console.log(`server running on port ${port}`);
+});
