@@ -1,5 +1,7 @@
 const express = require("express");
+const dotenv = require("dotenv");
 const wordCounter = require("./routers/4WordCountRoute");
+const rewrite = require("./routers/2rewriteRoute");
 const Md5Gen = require("./routers/7Md5Gen");
 const EngtoEng = require("./routers/11EngtoEngRoute");
 const smallText = require("./routers/15SmallTextRoute");
@@ -9,6 +11,7 @@ const SpellChecker = require("./routers/5SpellCheckRoute");
 // const connectDB = require('./config/db')
 
 const app = express();
+dotenv.config();
 let cors = require("cors");
 app.use(cors());
 app.use(express.json());
@@ -22,6 +25,7 @@ app.get("/", (req, res) => {
 });
 
 app.use("/wordcounter", wordCounter);
+app.use("/rewrite", rewrite);
 app.use("/md5", Md5Gen);
 
 app.use("/engtoeng", EngtoEng);
