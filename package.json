@@ -8,6 +8,7 @@
     "axios": "^1.2.2",
     "compromise": "^14.8.1",
     "countable": "^3.0.1",
+    "franc": "^6.1.0",
     "lodash": "^4.17.21",
     "mongoose": "^6.8.0",
     "react": "^18.2.0",
