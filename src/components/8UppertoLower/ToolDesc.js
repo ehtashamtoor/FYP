@@ -8,13 +8,13 @@ export const ToolDesc = () => {
 
       <p>Have you ever typed out a document, made a few capitalization mistakes and wished you won't have to waste much time editing? It happens a lot, and if you are using a typical word processing tool, you will have your mistakes autocorrected as you type, but those kinds of software only correct grammatical errors. If you have to capitalize on a whole portion, you will need to do it manually. And that takes time. However, with an online text transforming tool like ours, you can easily transform the case of your texts. All you have to do is copy and paste your text, then select the case you want to transform it to.</p>
 
-      <p>The Change Uppercase to Lowercase Tool is one of several SEO tools available on our site SmallSEOTools.com. It is an online text Converter that can receive both upper cases and lower case letters as input and do a text transform on them into desired cases.</p>
+      {/* <p>The Change Uppercase to Lowercase Tool is one of several SEO tools available on our site SmallSEOTools.com. It is an online text Converter that can receive both upper cases and lower case letters as input and do a text transform on them into desired cases.</p> */}
 
       <p>There are several sub tools inside the Change Title Case Converter Tool; we will review them below.</p>
 
       <h2>Case Converter Tool To Easily Transform Any Text</h2>
 
-      <p>Finally, the Change Title Capitalization Converter Tool is one of the useful tools you freely have access to on SmallSEOTools.com. The tool automatically changes case and ensures you do not lose any content you've expended time and energy creating. If there is any kind of “case error” in the text created, correcting the error is as simple as copying the text into the input area of the tool and engaging the right tool.</p>
+      {/* <p>Finally, the Change Title Capitalization Converter Tool is one of the useful tools you freely have access to on SmallSEOTools.com. The tool automatically changes case and ensures you do not lose any content you've expended time and energy creating. If there is any kind of “case error” in the text created, correcting the error is as simple as copying the text into the input area of the tool and engaging the right tool.</p> */}
 
       <p>The Change Small Text Converter Tool performs letter case conversions more seamlessly compared to traditional word editors; whose autocorrect function sometimes miss out on some errors in a text.</p>
 
@@ -27,7 +27,7 @@ export const ToolDesc = () => {
 
       <ol>
         <li>Copy the text you want to convert from the word processor you are using.</li>
-        <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li>
+        {/* <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li> */}
         <li>Paste the text you copied into the text area provided on the screen:</li>
         <li>Click on the “tOGGLE cASE” button.</li>
         <li>You should have your output in a few seconds:</li>
@@ -58,7 +58,7 @@ export const ToolDesc = () => {
 
       <ol>
         <li>Copy the text you want to convert from the word processor you are using.</li>
-        <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li>
+        {/* <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li> */}
         <li>Paste the text you copied into the text area provided on the screen:</li>
         <li>Click on the “lower case” button.</li>
         <li>You should have your output in a few seconds:</li>
@@ -74,7 +74,7 @@ export const ToolDesc = () => {
 
       <ol>
         <li>Copy the text you want to convert from the word processor you are using.</li>
-        <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li>
+        {/* <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li> */}
         <li>Paste the text you copied into the text area provided on the screen:</li>
         <li>Click on the “UPPER CASE” button.</li>
         <li>You should have your output in a few seconds:</li>
@@ -92,7 +92,7 @@ export const ToolDesc = () => {
 
       <ol>
         <li>Copy the text you want to convert from the word processor you are using.</li>
-        <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li>
+        {/* <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li> */}
         <li>Paste the text you copied into the text area provided on the screen:</li>
         <li>Click on the “Capitalize Word” button.</li>
         <li>You should have your output in a few seconds:</li>
@@ -107,7 +107,7 @@ export const ToolDesc = () => {
 
       <ol>
         <li>Copy the text you want to convert from the word processor you are using.</li>
-        <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li>
+        {/* <li>Once you have the text copied, open https://smallseotools.com/uppercase-to-lowercase.</li> */}
         <li>Paste the text you copied into the text area provided on the screen:</li>
         <li>Click on the “aLtErNaTe cAsE” button.</li>
         <li>You should have your output in a few seconds:</li>

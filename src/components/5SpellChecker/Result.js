@@ -22,7 +22,6 @@ export const Result = ({
   MainTool,
   setTextareaVal,
 }) => {
-  // Humans and animels are the best creations of Almighty ALLAH but human at most are the best of best from all the creationns living on the planat Earth.
 
   // console.log(ReadTime);
   let [mistakes, setmistakes] = useState(0);
@@ -293,7 +292,7 @@ export const Result = ({
               ></a>
             </Tippy>
           </div>
-          <div
+          {/* <div
             className={`d-inline-flex justify-content-center align-items-center flex-wrap ${styles.further_process}`}
           >
             <Link to={"/PlagiarismChecker"}>
@@ -302,7 +301,7 @@ export const Result = ({
             <Link to={"/ArticleRewritter"}>
               <button>Rephrase It</button>
             </Link>
-          </div>
+          </div> */}
         </div>
       </div>
     </>

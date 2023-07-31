@@ -1,138 +1,138 @@
 :root {
-    --btnsColor: #1E70B9;
-    --paraColor: #505050;
-    --borderColor: #E3E7ED;
+  --btnsColor: #1e70b9;
+  --paraColor: #505050;
+  --borderColor: #e3e7ed;
 }
 
 .toolWrapper {
-    background-color: white;
-    font-family: 'Nunito Sans', sans-serif;
+  background-color: white;
+  font-family: "Nunito Sans", sans-serif;
 }
 
 .Heading {
-    border-bottom: 1px solid var(--borderColor);
+  border-bottom: 1px solid var(--borderColor);
 }
 
 .Heading h4 {
-    font-size: 20px;
-    font-weight: bold;
+  font-size: 20px;
+  font-weight: bold;
 }
 
 .ToolMain p {
-    font-size: 14px;
+  font-size: 14px;
 }
 
 .textarea .text {
-    font-size: 1rem;
-    background-color: #F6F8FA;
-    border-radius: 0;
-    border: 1px solid var(--borderColor);
-    resize: none;
-    border-bottom: transparent;
+  font-size: 1rem;
+  background-color: #c5c6c7;
+  border-radius: 0;
+  border: 1px solid var(--borderColor);
+  resize: none;
+  border-bottom: transparent;
 }
 
 .text:focus {
-    box-shadow: 0 0 0 0 white;
+  box-shadow: 0 0 0 0 white;
 }
 
 form {
-    position: relative;
+  position: relative;
 }
 
 ::placeholder {
-    font-weight: bolder;
-    font-size: 15px;
-    color: #DDDDDD !important;
+  font-weight: bolder;
+  font-size: 15px;
+  color: #dddddd !important;
 }
 
 .btnsWrapper {
-    background: #F6F8FA;
-    border-bottom: 1px solid var(--borderColor);
-    border-left: 1px solid var(--borderColor);
-    border-right: 1px solid var(--borderColor);
+  background: #c5c6c7;
+  border-bottom: 1px solid var(--borderColor);
+  border-left: 1px solid var(--borderColor);
+  border-right: 1px solid var(--borderColor);
 }
 
 .uploadBtn {
-    background-color: var(--btnsColor);
-    color: white;
-    border-radius: 0;
-    padding: 3.3px 9px;
-    border: none;
-    cursor: pointer;
+  background-color: var(--btnsColor);
+  color: white;
+  border-radius: 0;
+  padding: 3.3px 9px;
+  border: none;
+  cursor: pointer;
 }
 
 .uploadBtns {
-    width: 2rem;
-    height: 2rem;
-    border: 1px solid #d2d3d3;
-    background-color: white;
-    padding: 2px;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid #d2d3d3;
+  background-color: white;
+  padding: 2px;
 }
 
 .formatSelects {
-    border: 1px solid var(--borderColor);
+  border: 1px solid var(--borderColor);
 }
 
 .formatSelects select {
-    border: 1px solid var(--borderColor);
-    color: #202020;
-    /* font-weight: bolder; */
-    padding: 8px;
-    width: 150px;
-    background-clip: border-box;
+  border: 1px solid var(--borderColor);
+  color: #202020;
+  /* font-weight: bolder; */
+  padding: 8px;
+  width: 150px;
+  background-clip: border-box;
 }
 
 .countBtns button {
-    background-color: var(--btnsColor);
-    border: none;
-    color: white;
-    border-radius: 0;
-    margin: 5px 10px;
-    padding: 10px 20px;
-    width: 160px;
+  background-color: var(--btnsColor);
+  border: none;
+  color: white;
+  border-radius: 0;
+  margin: 5px 10px;
+  padding: 10px 20px;
+  width: 160px;
 }
 
 /* other tools */
 .othertoolBtnsBox {
-    margin-left: 2rem;
+  margin-left: 2rem;
 }
 
 .othertoolBtnsBox :first-child button {
-    background: var(--btnsColor);
-    color: white;
-    padding: 7px;
-    border: none;
+  background: var(--btnsColor);
+  color: white;
+  padding: 7px;
+  border: none;
 }
 
 .othertoolBtns {
-    background-color: #F2F2F2;
-    border: none;
-    padding: 5px 10px;
-    font-size: 13px;
-    margin: 3px;
-    color: rgb(88, 88, 88);
-    border-left: 4px solid var(--btnsColor);
+  background-color: #f2f2f2;
+  border: none;
+  padding: 5px 10px;
+  font-size: 13px;
+  margin: 3px;
+  color: rgb(88, 88, 88);
+  border-left: 4px solid var(--btnsColor);
 }
 
 .otherbtns {
-    border: 1px solid var(--borderColor);
+  border: 1px solid var(--borderColor);
 }
 
 /* Tool info */
 
 .ToolInfo p,
 .ToolInfo ol li {
-    font-size: 14px;
-    color: var(--paraColor);
-    margin-bottom: 14px;
+  font-size: 14px;
+  color: var(--paraColor);
+  margin-bottom: 14px;
 }
 
-@media screen and (max-width: 768px){
-    .uploadBtn span{
-        display: none;
-    }
+@media screen and (max-width: 768px) {
+  .uploadBtn span {
+    display: none;
+  }
 
-    .countBtns :nth-child(2){
-        width: 250px;
-    }
+  .countBtns :nth-child(2) {
+    width: 250px;
+  }
 }

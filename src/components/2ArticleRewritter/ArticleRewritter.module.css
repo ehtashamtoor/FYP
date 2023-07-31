@@ -123,10 +123,10 @@
 }
 
 .inputSection {
-  background: #f6f8fa;
-  border: 1px solid var(--borderColor);
+  background: #c5c6c7;
+  /* border: 1px solid var(--borderColor); */
   position: relative;
-  min-height: 260px;
+  min-height: auto;
 }
 
 .hiddenTextarea {
@@ -138,6 +138,11 @@
   border: none;
   color: #202020;
   font-weight: 700;
+  background: #c5c6c7;
+}
+
+.hiddenTextarea:focus{
+  outline: none;
 }
 
 .inputSection textarea:focus .uploadOption {

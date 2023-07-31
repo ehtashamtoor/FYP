@@ -5,7 +5,7 @@ import styles from './SpellChecker.module.css'
 export const ToolDesc = () => {
     return (
         <div className={`col-md-9 col-12 mt-2 p-4 m-2 bg-white ${styles.ToolInfo}`}>
-            <h3>about spell check tool</h3>
+            <h3>About Spell Checker Tool</h3>
             <p>Spelling Checker or word checker, the name might have already given you clear idea of what this tool does. It is a tool that works same as the Google Correct Spelling tool, enabling you to fix the most arduous mistakes with a high degree of precision and speed while improving your English skills.</p>
 
             <p>If you aren’t getting enough comments on your blog posts, there’s an easy solution: misplace a comma!</p>
@@ -24,7 +24,7 @@ export const ToolDesc = () => {
             <h3>no more spelling mistakes use our spell checker</h3>
             <p>The first step towards an error free writing is to check your text for errors and the easiest way is to use a quality checker. Not to worry! You can find many over internet.</p>
 
-            <p>SmallSEOTools check spelling can work as a life saver as this spelling and grammar check will allow you to carry out a free tool. Our spell detector can correct even the more serious spelling mistakes with a matchless accuracy. It corrects your spelling mistakes, phonetic mistakes, typos as well as misused words according to the context of a sentence. We are sure that spelling correction has never been this faster and easier before. Amazing, right? You can correct multiple errors with just a single click. Our check spelling works on an advanced, patent-pending technology to modify and correct the mistakes including the mistakes that are usually left undetected by any other spelling correct software.</p>
+            <p>This Tool check spelling can work as a life saver as this spelling and grammar check will allow you to carry out a free tool. Our spell detector can correct even the more serious spelling mistakes with a matchless accuracy. It corrects your spelling mistakes, phonetic mistakes, typos as well as misused words according to the context of a sentence. We are sure that spelling correction has never been this faster and easier before. Amazing, right? You can correct multiple errors with just a single click. Our check spelling works on an advanced, patent-pending technology to modify and correct the mistakes including the mistakes that are usually left undetected by any other spelling correct software.</p>
 
 
             <h3>what mistakes will be corrected with our online text correction?</h3>

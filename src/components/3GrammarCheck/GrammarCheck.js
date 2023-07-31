@@ -102,17 +102,17 @@ export const GrammarCheck = () => {
                             </textarea>
                         </div>
 
-                        <div className={`d-flex align-items-center justify-content-between p-1 ${styles.btnsWrapper}`}>
+                        <div className={`    d-flex align-items-center justify-content-between p-1 ${styles.btnsWrapper}`}>
 
                             <div className={`${styles.fileBtns}`}>
-                                <label htmlFor="fileupload" className={`text-white ${styles.uploadBtn}`}>
+                                {/* <label htmlFor="fileupload" className={`text-white ${styles.uploadBtn}`}>
                                     <img src="https://smallseotools.com/webimages/ar_upload_file.svg" alt="paperClip" />
                                     <input type="file" accept='.txt, .doc,.docx,.odt,.tex,.pdf,.rtf' className='d-none' id='fileupload' />
-                                </label>
+                                </label> */}
 
-                                <button className={`m-1 ${styles.uploadBtns}`}><img src="https://smallseotools.com/webimages/dropbox.svg" alt="dropBox" className='img-fluid' /></button>
+                                {/* <button className={`m-1 ${styles.uploadBtns}`}><img src="https://smallseotools.com/webimages/dropbox.svg" alt="dropBox" className='img-fluid' /></button>
 
-                                <button className={`${styles.uploadBtns}`}><img src="https://smallseotools.com/webimages/google-drive.svg" alt="Googledrive" className='img-fluid' /></button>
+                                <button className={`${styles.uploadBtns}`}><img src="https://smallseotools.com/webimages/google-drive.svg" alt="Googledrive" className='img-fluid' /></button> */}
                             </div>
 
                             <div className='d-flex align-items-center'>
@@ -179,7 +179,7 @@ export const GrammarCheck = () => {
 
                                 }}>Grammar Check</button>
 
-                                <button className={`${styles.beepingBtn}`}>Deep Grammar Check</button>
+                                {/* <button className={`${styles.beepingBtn}`}>Deep Grammar Check</button> */}
                             </div>
                         </div>
 

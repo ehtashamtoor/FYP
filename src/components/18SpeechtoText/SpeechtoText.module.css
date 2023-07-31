@@ -27,13 +27,14 @@
 }
 
 .mainArea {
-    background-color: #F6F8FA;
+    background-color: #c5c6c7;
     border: 1px solid var(--borderColor);
 }
 
 .select {
     min-width: 28%;
     height: 31px;
+    box-shadow: 0px 0px 1px black;
     background: white;
     border: 1px solid #d3d3d3;
 }

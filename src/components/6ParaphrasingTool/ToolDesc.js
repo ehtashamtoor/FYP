@@ -194,8 +194,8 @@ export const ToolDesc = () => {
       <h2>How Does the Paraphrase Tool Work?</h2>
       <p>
         The professional paraphrasing tool offered by{" "}
-        <a data-name="2-sst" href="https://smallseotools.com/">
-          SmallSEOTools
+        <a data-name="2-sst" href="https://Paraphrasing.com/">
+        this tool 
         </a>{" "}
         is based on advanced algorithms that provide its users with top-quality
         article rephrasing. This online facility doesn’t just change some words with
@@ -222,9 +222,9 @@ export const ToolDesc = () => {
         consequences. Hence, using paraphrase online is an easy way of avoiding this
         plague from your content. You can even check plagiarism of rephrased content
         with online{" "}
-        <a data-name="18-sst" href="https://smallseotools.com/plagiarism-checker/">
+        {/* <a data-name="18-sst" href="https://smallseotools.com/plagiarism-checker/">
           plagiarism checker
-        </a>{" "}
+        </a>{" "} */}
         tool quickly.{" "}
       </p>
       <h3>Discard Manual Efforts</h3>
@@ -246,10 +246,10 @@ export const ToolDesc = () => {
         factor in your articles and helps you in getting your hands on the results
         you’re looking for.
       </p>
-      <h2>Features of Paraphrasing Tool by SmallSEOTools</h2>
+      <h2>Features of Paraphrasing Tool by  this tool </h2>
       <p>
         You can enjoy the following features with the rephrase tool available on
-        SmallSEOTools.
+        this tool   .
       </p>
       <h3>Upload as You Desire</h3>
       <p>
@@ -296,9 +296,9 @@ export const ToolDesc = () => {
         The key advantage of using this paraphrase tool is that you can generate as
         many articles as you desire without wasting time. Productivity is a serious
         issue when it comes to uploading blogs on a similar topic. The best{" "}
-        <a data-name="26-sst" href="https://smallseotools.com/paraphrasing-tool/">
+        {/* <a data-name="26-sst" href="https://smallseotools.com/paraphrasing-tool/">
           paraphrasing tool
-        </a>{" "}
+        </a>{" "} */}
         allows you to be more productive as it helps you generate newer versions of
         the existing articles without spending time or money{" "}
       </p>
@@ -325,12 +325,12 @@ export const ToolDesc = () => {
         device or install any plugins for paraphrasing your articles with this
         online facility.
       </p>
-      <h3>No Need to pay Anyone</h3>
+      {/* <h3>No Need to pay Anyone</h3>
       <p>
         The paraphraser you find on smallseotools.com offers you an advanced and
         reliable tool that allows you to rephrase text without paying a single
         penny.
-      </p>
+      </p> */}
       <h3>Select the Adequate Synonyms</h3>
       <p>
         Once you rephrase a paragraph, this online utility highlights the words it
@@ -387,9 +387,9 @@ export const ToolDesc = () => {
         No! The paraphrasing tool provides you with content that is free of
         grammatical mistakes. If you still want to ensure that your text contains no
         grammar issues, you can use our{" "}
-        <a href="https://smallseotools.com/grammar-checker/" data-name="22-sst">
+        {/* <a href="https://smallseotools.com/grammar-checker/" data-name="22-sst">
           grammar checker
-        </a>{" "}
+        </a>{" "} */}
         for a quick review!{" "}
       </p>
       <h3>What Operating Systems Support this Paraphrase Tool?</h3>
@@ -399,7 +399,7 @@ export const ToolDesc = () => {
       </p>
       <h3>Do I Need to Get Registered for Using This Tool?</h3>
       <p>
-        No! The paraphrasing tool offered by SmallSEOTools doesn’t ask its users to
+        No! The paraphrasing tool offered by this tool doesn’t ask its users to
         go through the registration process. You can use this tool on the go without
         getting registered.
       </p>

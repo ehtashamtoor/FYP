@@ -1,26 +1,26 @@
-import React, { useState } from 'react'
-import styles from './Paraphrasing.module.css'
-import { Result } from './Result'
-import { ToolDesc } from './ToolDesc'
+import React, { useState } from "react";
+import styles from "./Paraphrasing.module.css";
+import { Result } from "./Result";
+import { ToolDesc } from "./ToolDesc";
 
 export const ParaphrasingTool = () => {
-    const [showResult, setShowResult] = useState(false);
+  const [showResult, setShowResult] = useState(false);
 
-    return (
-        <>
-            <div className={`col-md-9 col-12 mt-2 m-2 ${styles.toolWrapper}`}>
-                <div className={`col-12 p-2 ${styles.Heading} text-center`}>
-                    <h4>
-                        Paraphrasing Tool
-                    </h4>
-                </div>
+  return (
+    <>
+      <div className={`col-md-9 col-12 mt-2 m-2 ${styles.toolWrapper}`}>
+        <div className={`col-12 p-2 ${styles.Heading} text-center`}>
+          <h4>Paraphrasing Tool</h4>
+        </div>
 
-                <div className={`col-12 p-4 ${styles.ToolMain}`}>
-                    <p className='text-center'>
-                        Paraphrasing tool helps you to paraphrase your articles online. This rephrase tool can reword sentences & paragraphs in a couple of seconds.
-                    </p>
+        <div className={`col-12 p-4 ${styles.ToolMain}`}>
+          <p className="text-center">
+            Paraphrasing tool helps you to paraphrase your articles online. This
+            rephrase tool can reword sentences & paragraphs in a couple of
+            seconds.
+          </p>
 
-                    <a href="https://pro.smallseotools.com/paraphrasing-pricing" className={`${styles.pc_pro_banner} border-bottom-0 d-lg-flex d-block text-center text-decoration-none justify-content- text-body pb-2 border1 bg_383b3d mt-3`}>
+          {/* <a href="https://pro.smallseotools.com/paraphrasing-pricing" className={`${styles.pc_pro_banner} border-bottom-0 d-lg-flex d-block text-center text-decoration-none justify-content- text-body pb-2 border1 bg_383b3d mt-3`}>
 
                         <span className={`${styles.bannerFlag} d-inline-flex text-center text-white fw_700 align-items-center justify-content-center p-1 m-0`}>
                             <img src="https://smallseotools.com/webimages/pc-crown1.png" alt="pro" className="mr-2" />
@@ -65,11 +65,11 @@ export const ParaphrasingTool = () => {
                             </span>
                             <span className={`${styles.clickhereBtn} text-white`}>Click here</span>
                         </div>
-                    </a>
+                    </a> */}
 
-                    <form method="POST" action="" acceptCharset="UTF-8">
-                        <div className={`${styles.toolInput} mt-3 p-4`} >
-                            <div className={`${styles.statusTabs} bg-white text-center d-flex align-items-center px-md-3 py-md-2 px-1 justify-content-between`}>
+          <form method="POST" action="" acceptCharset="UTF-8">
+            <div className={`${styles.toolInput} mt-3 p-4`}>
+              {/* <div className={`${styles.statusTabs} bg-white text-center d-flex align-items-center px-md-3 py-md-2 px-1 justify-content-between`}>
                                 <div className={`rounded-circle p-2 ${styles.imgStyle} ${styles.step_1}`} />
                                 <div className={`${styles.textStyle}`}>Paste Article</div>
                                 <div className={`rounded ${styles.progressbarStyle} mx-1 step_2`} />
@@ -81,25 +81,24 @@ export const ParaphrasingTool = () => {
                                 <div className={`rounded ${styles.progressbarStyle} mx-1 step_3`} />
                                 <div className={`rounded-circle p-2 ${styles.imgStyle} ${styles.step_3}`} />
                                 <div className={`${styles.textStyle}`}>Done</div>
-                            </div>
-                            <div className={`${styles.inputSection} bg-white`}>
-                                <textarea
-                                    className="d-flex ar_txtarea p-2 cus_scrollbar"
-                                    onpaste="count()"
-                                    onkeyup="count()"
-                                    name="ar_text"
-                                    cols={50}
-                                    rows={10}
-                                    defaultValue={""}
-                                />
-                                <div className={`${styles.uploadOption}`}>
-                                    <p className="d1 fw_700">Paste content here to rewrite</p>
-                                    <p className="d2 fw_700">OR</p>
+                            </div> */}
+              <div className={`${styles.inputSection} `}>
+                <textarea
+                  className="d-flex ar_txtarea p-2 cus_scrollbar"
+                  onpaste="count()"
+                  onkeyup="count()"
+                  name="ar_text"
+                  cols={50}
+                  rows={10}
+                  defaultValue={""}
+                />
+                <div className={`${styles.uploadOption}`}>
+                  {/* <p className="d1 fw_700">Paste content here to rewrite</p> */}
+                  {/* <p className="d2 fw_700">OR</p>
                                     <p className="d1 fw_700">Drop file here</p>
-                                    <p className="fw_700" style={{ color: "#ACACAC", fontSize: "13px" }}>(.tex, .txt, .doc, .docx, .odt, .pdf, .rtf)</p>
+                                    <p className="fw_700" style={{ color: "#ACACAC", fontSize: "13px" }}>(.tex, .txt, .doc, .docx, .odt, .pdf, .rtf)</p> */}
 
-
-                                    <div className="d-inline-flex align-items-center">
+                  {/* <div className="d-inline-flex align-items-center">
                                         <label htmlFor="fileupload" className={`text-white ${styles.uploadBtn}`}>
                                             <img src="https://smallseotools.com/webimages/ar_upload_file.svg" alt="paperClip" />
                                             <input type="file" accept='.txt, .doc,.docx,.odt,.tex,.pdf,.rtf' className='d-none' id='fileupload' />
@@ -107,23 +106,26 @@ export const ParaphrasingTool = () => {
                                         <button className={`m-1 ${styles.uploadBtns}`}><img src="https://smallseotools.com/webimages/dropbox.svg" alt="dropBox" className='img-fluid' /></button>
 
                                         <button className={`${styles.uploadBtns}`}><img src="https://smallseotools.com/webimages/google-drive.svg" alt="Googledrive" className='img-fluid' /></button>
-                                    </div>
-                                </div>
-                                <div className="d-flex justify-content-end m-1" id="clear_icon_con">
-                                    <img
-                                        src="https://smallseotools.com/webimages/clear_txt.svg"
-                                        style={{ display: "none" }}
-                                        data-name="Clear?"
-                                        data-toggle="tooltip"
-                                        title=""
-                                        className="img-fluid"
-                                        data-original-title="Clear?"
-                                        alt=''
-                                    />
-                                </div>
-                            </div>
+                                    </div> */}
+                </div>
+                <div
+                  className="d-flex justify-content-end m-1"
+                  id="clear_icon_con"
+                >
+                  <img
+                    src="https://smallseotools.com/webimages/clear_txt.svg"
+                    style={{ display: "none" }}
+                    data-name="Clear?"
+                    data-toggle="tooltip"
+                    title=""
+                    className="img-fluid"
+                    data-original-title="Clear?"
+                    alt=""
+                  />
+                </div>
+              </div>
 
-
+              {/* 
                             <div className="d-flex justify-content-center mt-2">
                                 <div className="m-2">
                                     <div className={`${styles.LangTitle}`}><b>Languages</b></div>
@@ -254,9 +256,9 @@ export const ParaphrasingTool = () => {
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-                        </div>
-                        <div className={`d-flex justify-content-md-between justify-content-center ${styles.limit_count} my-2`}>
+                            </div> */}
+            </div>
+            {/* <div className={`d-flex justify-content-md-between justify-content-center ${styles.limit_count} my-2`}>
                             <div className="d-flex align-items-center justify-content-center flex-wrap">
 
                                 <div className="m-2">Limit: 2000 Words</div>
@@ -273,30 +275,31 @@ export const ParaphrasingTool = () => {
                             <div>
                                 Words count: <span id="count_">0</span>
                             </div>
-                        </div>
+                        </div> */}
 
-                        <div className="row m-2">
-                            <div className={`col-12 text-center ${styles.countBtns}`}>
-                                <button onClick={(e) => {
-                                    e.preventDefault()
-                                    setShowResult(true)
-                                }}>Paraphrase</button>
-                                <button className={`${styles.AIrewriteBtn}`}>
+            <div className="row m-2">
+              <div className={`col-12 text-center ${styles.countBtns}`}>
+                <button
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setShowResult(true);
+                  }}
+                >
+                  Paraphrase
+                </button>
+                {/* <button className={`${styles.AIrewriteBtn}`}>
                                     <img src="https://smallseotools.com/webimages/pc-crown1.png" alt="crownicon" className='img-fluid' />
                                     <span>AI Rewritter</span>
-                                </button>
-                                <button className={`${styles.beepingBtn}`}>Check Grammar</button>
-                            </div>
-                        </div>
+                                </button> */}
+                {/* <button className={`${styles.beepingBtn}`}>Check Grammar</button> */}
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
 
-                    </form>
-                </div>
-            </div >
-
-            {
-                showResult ? <Result /> : ""
-            }
-            <ToolDesc />
-        </>
-    )
-}
+      {showResult ? <Result /> : ""}
+      <ToolDesc />
+    </>
+  );
+};

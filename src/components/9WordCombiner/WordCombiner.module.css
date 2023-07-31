@@ -1,273 +1,271 @@
 :root {
-    --btnsColor: #1E70B9;
-    --paraColor: #505050;
-    --borderColor: #E3E7ED;
+  --btnsColor: #1e70b9;
+  --paraColor: #505050;
+  --borderColor: #e3e7ed;
 }
 
 .toolWrapper {
-    background-color: white;
-    font-family: 'Nunito Sans', sans-serif;
-    padding-bottom: 20px;
+  background-color: white;
+  font-family: "Nunito Sans", sans-serif;
+  padding-bottom: 20px;
 }
 
 .Heading {
-    border-bottom: 1px solid var(--borderColor);
+  border-bottom: 1px solid var(--borderColor);
 }
 
 .Heading h4 {
-    font-size: 20px;
-    font-weight: bold;
+  font-size: 20px;
+  font-weight: bold;
 }
 
 .ToolMain {
-    padding: 5px 20px;
+  padding: 5px 20px;
 }
 
 .ToolMain p {
-    font-size: 14px;
-    margin: 20px 0px;
+  font-size: 14px;
+  margin: 20px 0px;
 }
 
 .Box {
-    background-color: #F6F8FA;
-    border: 1px solid var(--borderColor);
+  background-color: #f6f8fa;
+  border: 1px solid var(--borderColor);
 }
 
 .Box p {
-    font-size: 14px;
-    color: var(--paraColor);
+  font-size: 14px;
+  color: var(--paraColor);
 }
 
 .sampleDataBtns {
-    display: flex;
-    justify-content: space-around;
+  display: flex;
+  justify-content: space-around;
 }
 
 .sampleDataBtns button {
-    background-color: white;
-    border: 1px solid var(--borderColor);
-    color: rgb(39, 39, 39);
-    font-weight: 550;
-    font-size: 14px;
-    border-radius: 0;
-    padding: 10px 20px;
-    margin: 0 4px;
+  background-color: white;
+  border: 1px solid var(--borderColor);
+  color: rgb(39, 39, 39);
+  font-weight: 550;
+  font-size: 14px;
+  border-radius: 0;
+  padding: 10px 20px;
+  margin: 0 4px;
 }
 
 .sampleDataBtns button:hover {
-    background-color: var(--btnsColor);
-    color: white;
+  background-color: var(--btnsColor);
+  color: white;
 }
 
 .text::placeholder {
-    color: var(--borderColor);
-    font-weight: 600;
+  color: var(--borderColor);
+  font-weight: 600;
 }
 
 .textareaWrapper textarea {
-    resize: none;
-    border: 1px solid var(--borderColor);
-    padding: 8px;
-    margin-top: 8px;
-    margin-left: 8px;
-    font-size: 14px;
-    font-weight: bold;
+  resize: none;
+  border: 1px solid var(--borderColor);
+  padding: 8px;
+  margin-top: 8px;
+  margin-left: 8px;
+  background-color: #c5c6c7;
+  font-size: 14px;
+  font-weight: bold;
 }
-.prePostBox input::placeholder{
-    font-size: 13px !important;
-    text-align: left !important; 
+.prePostBox input::placeholder {
+  font-size: 13px !important;
+  text-align: left !important;
 }
-.active{
-    background: var(--btnsColor) !important;
-    color: white !important;
+.active {
+  background: var(--btnsColor) !important;
+  color: white !important;
 }
 
 @media screen and (max-width: 768px) {
-    .textareaWrapper textarea {
-        width: 100%;
-    }
+  .textareaWrapper textarea {
+    width: 100%;
+  }
 }
 
 .textareaWrapper textarea:focus {
-    outline: none;
+  outline: none;
 }
 
 .btnsWrapper {
-    background: #F6F8FA;
-    border-bottom: 1px solid var(--borderColor);
-    border-left: 1px solid var(--borderColor);
-    border-right: 1px solid var(--borderColor);
-    padding-bottom: 5px;
-    padding-right: 5px;
+  background: #c5c6c7;
+  border-bottom: 1px solid var(--borderColor);
+  border-left: 1px solid var(--borderColor);
+  border-right: 1px solid var(--borderColor);
+  padding-bottom: 5px;
+  padding-right: 5px;
 }
 
 .WordInfoBox {
-    display: flex !important;
-    justify-content: space-between;
-    margin: 0 10px;
+  display: flex !important;
+  justify-content: space-between;
+  margin: 0 10px;
 }
 
 .WordInfoBox div {
-    width: fit-content;
-    font-size: 14px;
+  width: fit-content;
+  font-size: 14px;
 }
 
 .mainBtns button {
-    background-color: var(--btnsColor);
-    border: none;
-    color: white;
-    border-radius: 0;
-    margin: 5px 10px;
-    padding: 10px 20px;
-    width: 10rem;
+  background-color: var(--btnsColor);
+  border: none;
+  color: white;
+  border-radius: 0;
+  margin: 5px 10px;
+  padding: 10px 20px;
+  width: 10rem;
 }
 
 .extraOptionsWrapper {
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 }
 
 .extraOptionBtn {
-    background-color: white;
-    border: 1px solid var(--borderColor);
-    color: rgb(49, 49, 49);
-    border-radius: 0;
-    font-size: 14px;
-    font-weight: 600;
-    margin: 5px 10px;
-    padding: 10px;
-    padding-right: 30px;
-    position: relative;
+  background-color: white;
+  border: 1px solid var(--borderColor);
+  color: rgb(49, 49, 49);
+  border-radius: 0;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 5px 10px;
+  padding: 10px;
+  padding-right: 30px;
+  position: relative;
 }
 
 .plusMinus {
-    color: #fff;
-    position: absolute;
-    right: 6px;
-    background: var(--btnsColor);
-    border-radius: 20px;
-    width: 20px;
-    height: 20px;
-    display: inline-flex;
-    justify-content: center;
+  color: #fff;
+  position: absolute;
+  right: 6px;
+  background: var(--btnsColor);
+  border-radius: 20px;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  justify-content: center;
 }
 
 .extraOptionsWrapper div {
-    color: rgb(49, 49, 49);
-    font-weight: 600;
-    font-size: 14px;
+  color: rgb(49, 49, 49);
+  font-weight: 600;
+  font-size: 14px;
 }
 
 .extraOptionsWrapper input {
-    width: 100px;
-    height: 40px;
-    font-size: 14px;
-    border: 1px solid var(--borderColor);
-    margin: 0 4px;
-    padding: 3px;
+  width: 100px;
+  height: 40px;
+  font-size: 14px;
+  border: 1px solid var(--borderColor);
+  margin: 0 4px;
+  padding: 3px;
 }
 
-
 .extraOptionsDiv {
-    display: flex;
-    flex-wrap: wrap;
+  display: flex;
+  flex-wrap: wrap;
 }
 
 .extraOptionsDiv div {
-    text-align: left;
-    font-size: 14px;
-    font-weight: 600;
-    color: rgb(66, 65, 65);
-    margin-bottom: 5px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(66, 65, 65);
+  margin-bottom: 5px;
 }
 
 .extraOptionsDiv select {
-    height: 40px;
-    font-size: 13px;
-    color: #505050;
-    border: 1px solid var(--borderColor);
-    font-weight: bold;
-    padding-left: 9px;
+  height: 40px;
+  font-size: 13px;
+  color: #505050;
+  border: 1px solid var(--borderColor);
+  font-weight: bold;
+  padding-left: 9px;
 }
 
 .extraOptionsDiv input {
-    /* min-width: 100px; */
-    height: 40px;
-    font-size: 14px;
-    border: 1px solid var(--borderColor);
-    margin: 0 4px;
-    padding: 3px;
+  /* min-width: 100px; */
+  height: 40px;
+  font-size: 14px;
+  border: 1px solid var(--borderColor);
+  margin: 0 4px;
+  padding: 3px;
 }
 
 .prePostBox {
-    text-align: left;
-    padding-left: 10px;
+  text-align: left;
+  padding-left: 10px;
 }
-
-
 
 /* Tool info */
 .ToolInfo p,
 .ToolInfo ol li {
-    font-size: 14px;
-    color: var(--paraColor);
+  font-size: 14px;
+  color: var(--paraColor);
 }
 
 @media screen and (max-width: 768px) {
-
-    .extraOptionsWrapper input,
-    .extraOptionsDiv input {
-        width: 100%;
-    }
-
+  .extraOptionsWrapper input,
+  .extraOptionsDiv input {
+    width: 100%;
+  }
 }
-
-
 
 /* ----------------------------------- RESULT STYLING------------------------------------ */
 
 .share_options {
-    border: 1px solid var(--borderColor);
+  border: 1px solid var(--borderColor);
 }
 
 .or_combi {
-    font-size: 18px;
-    font-weight: bold;
-    text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
 }
 
 .comb_res {
-    padding: 10px;
-    height: 200px;
-    font-size: 15px;
-    overflow: auto;
-    border: 1px solid var(--borderColor);
+  padding: 10px;
+  height: 200px;
+  font-size: 15px;
+  overflow: auto;
+  border: 1px solid var(--borderColor);
 }
 
 .share_options_btns a {
-    background-color: #F2F5F7;
-    border: 1px solid #E3E7ED;
-    width: 45px;
-    height: 45px;
-    background-position: center;
-    background-repeat: no-repeat;
-    cursor: pointer;
+  background-color: #f2f5f7;
+  border: 1px solid #e3e7ed;
+  width: 45px;
+  height: 45px;
+  background-position: center;
+  background-repeat: no-repeat;
+  cursor: pointer;
 }
 
 .ar_copy {
-    background: url("https://smallseotools.com/webimages/ar_copy.svg") no-repeat center;
+  background: url("https://smallseotools.com/webimages/ar_copy.svg") no-repeat
+    center;
 }
 
 .ar_copy:hover {
-    background: url("https://smallseotools.com/webimages/ar_copy_hover.svg") no-repeat center;
-    background-color: var(--btnsColor);
+  background: url("https://smallseotools.com/webimages/ar_copy_hover.svg")
+    no-repeat center;
+  background-color: var(--btnsColor);
 }
 
 .ar_download {
-    background: url("https://smallseotools.com/webimages/ar_download.svg") no-repeat center;
+  background: url("https://smallseotools.com/webimages/ar_download.svg")
+    no-repeat center;
 }
 
 .ar_download:hover {
-    background: url("https://smallseotools.com/webimages/ar_download_hover.svg") no-repeat center;
-    background-color: var(--btnsColor);
+  background: url("https://smallseotools.com/webimages/ar_download_hover.svg")
+    no-repeat center;
+  background-color: var(--btnsColor);
 }

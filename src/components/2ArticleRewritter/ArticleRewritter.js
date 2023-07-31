@@ -204,7 +204,7 @@ export const ArticleRewritter = () => {
                                 <div className={`rounded-circle p-2 ${styles.imgStyle} ${styles.step_3}`} />
                                 <div className={`${styles.textStyle}`}>Done</div>
                             </div> */}
-              <div className={`${styles.inputSection} bg-white`}>
+              <div className={`${styles.inputSection}`}>
                 <textarea
                   className={`d-flex ${styles.hiddenTextarea}`}
                   cols={50}

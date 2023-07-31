@@ -33,7 +33,7 @@
 
 .textarea .text {
     font-size: 1rem;
-    background-color: #F6F8FA;
+    background-color: #c5c6c7;
     border-radius: 0;
     resize: none;
     border: 1px solid var(--borderColor);
@@ -55,7 +55,7 @@ form {
 }
 
 .btnsWrapper {
-    background: #F6F8FA;
+    background: #c5c6c7;
     border-bottom: 1px solid var(--borderColor);
     border-left: 1px solid var(--borderColor);
     border-right: 1px solid var(--borderColor);
@@ -74,11 +74,14 @@ form {
     display: flex !important;
     justify-content: space-between;
     margin: 0 10px;
+
 }
 
 .WordInfoBox div {
     width: fit-content;
     font-size: 14px;
+    font-weight: bold;
+
 }
 
 .formatBtns button {

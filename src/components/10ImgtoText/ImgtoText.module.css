@@ -1,135 +1,142 @@
 :root {
-    --btnsColor: #1E70B9;
-    --paraColor: #505050;
-    --borderColor: #E3E7ED;
+  --btnsColor: #1e70b9;
+  --paraColor: #505050;
+  --borderColor: #e3e7ed;
 }
 
 .toolWrapper {
-    background-color: white;
-    font-family: 'Nunito Sans', sans-serif;
+  background-color: white;
+  font-family: "Nunito Sans", sans-serif;
 }
 
 .Heading {
-    border-bottom: 1px solid var(--borderColor);
+  border-bottom: 1px solid var(--borderColor);
 }
 
 .Heading h4 {
-    font-size: 20px;
-    font-weight: 700;
+  font-size: 20px;
+  font-weight: 700;
 }
-
+.BoxContent {
+  background-color: #c5c6c7;
+}
 .ToolMain {
-    padding: 5px 20px;
+  padding: 5px 20px;
 }
 
 .ToolMain p {
-    font-size: 14px;
+  font-size: 14px;
 }
 
 .Box {
-    background-color: #F6F8FA;
-    border: 1px solid var(--borderColor);
+  background-color: #c5c6c7;
+  border: 1px solid var(--borderColor);
 }
 
 .Box p {
-    font-size: 14px;
-    color: var(--paraColor);
+  font-size: 14px;
+  color: var(--paraColor);
 }
 
 .uploadBtn {
-    background-color: var(--btnsColor);
-    color: white;
-    border-radius: 0;
-    padding: 3.3px 9px;
-    border: none;
-    cursor: pointer;
+  background-color: var(--btnsColor);
+  color: #c5c6c7;
+  border-radius: 0;
+  padding: 3.3px 9px;
+  border: none;
+  cursor: pointer;
 }
 
 .uploadBtns {
-    width: 2rem;
-    height: 2rem;
-    border: 1px solid #d2d3d3;
-    background-color: white;
-    padding: 2px;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid #d2d3d3;
+  background-color: white;
+  padding: 2px;
 }
 
 .convertBtn button {
-    background-color: var(--btnsColor);
-    border: none;
-    color: white;
-    border-radius: 0;
-    margin: 5px 10px;
-    margin-bottom: 30px;
-    padding: 10px 20px;
+  background-color: var(--btnsColor);
+  border: none;
+  color: white;
+  border-radius: 0;
+  margin: 5px 10px;
+  margin-bottom: 30px;
+  padding: 10px 20px;
 }
 
 /* Tool info */
 
 .ToolInfo p,
 .ToolInfo ol li {
-    font-size: 14px;
-    color: var(--paraColor);
+  font-size: 14px;
+  color: var(--paraColor);
 }
 
 @media screen and (max-width: 768px) {
-    .convertBtn button {
-        width: 250px;
-    }
+  .convertBtn button {
+    width: 220px;
+  }
 }
-
 
 /* ----------------------------------- RESULT STYLING------------------------------------ */
 
 .share_options {
-    border: 1px solid var(--borderColor);
+  border: 1px solid var(--borderColor);
 }
 
 .or_combi {
-    font-size: 18px;
-    font-weight: bold;
-    text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
 }
 
 .comb_res {
-    padding: 10px;
-    height: auto;
-    font-size: 15px;
-    overflow: auto;
-    border: 1px solid var(--borderColor);
+  padding: 10px;
+  height: auto;
+  font-size: 15px;
+  overflow: auto;
+  border: 1px solid var(--borderColor);
 }
 
 .share_options_btns span {
-    background-color: #F2F5F7;
-    border: 1px solid #E3E7ED;
-    width: 45px;
-    height: 45px;
-    background-position: center;
-    background-repeat: no-repeat;
-    cursor: pointer;
+  background-color: #f2f5f7;
+  border: 1px solid #e3e7ed;
+  width: 45px;
+  height: 45px;
+  background-position: center;
+  background-repeat: no-repeat;
+  cursor: pointer;
 }
 
 .ar_tryagain {
-    background: url("https://smallseotools.com/webimages/ar_tryagain.svg") no-repeat center;
+  background: url("https://smallseotools.com/webimages/ar_tryagain.svg")
+    no-repeat center;
 }
 
 .ar_tryagain:hover {
-    background: url("https://smallseotools.com/webimages/ar_tryagain_hover.svg") no-repeat center;
-    background-color: var(--btnsColor);
+  background: url("https://smallseotools.com/webimages/ar_tryagain_hover.svg")
+    no-repeat center;
+  background-color: var(--btnsColor);
 }
 .ar_copy {
-    background: url("https://smallseotools.com/webimages/ar_copy.svg") no-repeat center;
+  background: url("https://smallseotools.com/webimages/ar_copy.svg") no-repeat
+    center;
 }
 
 .ar_copy:hover {
-    background: url("https://smallseotools.com/webimages/ar_copy_hover.svg") no-repeat center;
-    background-color: var(--btnsColor);
+  background: url("https://smallseotools.com/webimages/ar_copy_hover.svg")
+    no-repeat center;
+  background-color: var(--btnsColor);
 }
 
 .ar_download {
-    background: url("https://smallseotools.com/webimages/ar_download.svg") no-repeat center;
+  background: url("https://smallseotools.com/webimages/ar_download.svg")
+    no-repeat center;
 }
 
 .ar_download:hover {
-    background: url("https://smallseotools.com/webimages/ar_download_hover.svg") no-repeat center;
-    background-color: var(--btnsColor);
+  background: url("https://smallseotools.com/webimages/ar_download_hover.svg")
+    no-repeat center;
+  background-color: var(--btnsColor);
 }
