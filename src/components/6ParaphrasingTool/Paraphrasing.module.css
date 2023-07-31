@@ -142,7 +142,7 @@
 
 
 .inputSection {
-    background: #F6F8FA;
+    background: #c5c6c7;
     border: 1px solid var(--borderColor);
     position: relative;
     min-height: 260px;
@@ -150,6 +150,7 @@
 
 .inputSection textarea {
     width: 100%;
+    background: #c5c6c7;
     height: 250px;
     outline: none;
     resize: none;

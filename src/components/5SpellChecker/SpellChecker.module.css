@@ -28,11 +28,12 @@
 
 .textarea .text {
     font-size: 1rem;
-    background-color: #F6F8FA;
+    background-color: #C5C6C7;
     border-radius: 0;
     resize: none;
     border: 1px solid var(--borderColor);
     border-bottom: transparent;
+    font-weight: bold;
 }
 
 .text:focus {
@@ -58,7 +59,7 @@ form {
 }
 
 .btnsWrapper {
-    background: #F6F8FA;
+    background:  #C5C6C7;
     border-bottom: 1px solid var(--borderColor);
     border-left: 1px solid var(--borderColor);
     border-right: 1px solid var(--borderColor);
@@ -91,6 +92,7 @@ form {
 .WordInfoBox div {
     width: fit-content;
     font-size: 14px;
+    font-weight: 600;
     /* font-weight: bold; */
 }
 

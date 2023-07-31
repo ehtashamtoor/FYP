@@ -5,7 +5,7 @@ export const ToolDesc = () => {
     return (
         <div className={`col-md-9 col-12 mt-2 p-4 m-2 bg-white ${styles.ToolInfo}`}>
             <h2>Online Grammar Check Free Tool</h2>
-            <p>SmallSEOTools offers an AI-based free writing checker to aid the proofreading phase for anyone involved in the writing tasks. This sentence check tool is based on advanced algorithms that identify mistakes and provide context-based suggestions to resolve them. No matter how many pieces of content you wish to proofread, you can use this grammar checker free online tool without facing any restrictions or paying a penny. There is no need to worry about finding grammar mistakes on your own, as this automated writing assistant is readily available round the clock.</p>
+            <p>This tool is offers an AI-based free writing checker to aid the proofreading phase for anyone involved in the writing tasks. This sentence check tool is based on advanced algorithms that identify mistakes and provide context-based suggestions to resolve them. No matter how many pieces of content you wish to proofread, you can use this grammar checker free online tool without facing any restrictions or paying a penny. There is no need to worry about finding grammar mistakes on your own, as this automated writing assistant is readily available round the clock.</p>
 
             <h2>How Does this Free Grammar Checker Help to Improve Your Content?</h2>
             <p>Improving your content concerning grammar could become a tricky task, especially if you don’t have a strong grip on grammar rules. The online grammar editor can prove to be vital for you in certain conditions, as it helps you to fix grammar blunders. Our grammar check free tool can provide correct grammar online and help to improve your content in the following ways.</p>
@@ -322,7 +322,7 @@ export const ToolDesc = () => {
                 </li>
             </ul>
 
-            <p>To check grammar online, you can access SmallSEOTools through your web browser, open the English grammar check online tool, paste content, and click the given button to instantly get your hands on accurate results.</p>
+            <p>To check grammar online, you can access this tool through your web browser, open the English grammar check online tool, paste content, and click the given button to instantly get your hands on accurate results.</p>
             <ul>
                 <li>
                     <h4>Can I Check my Grammar and Spell Blunders at Once?</h4>
@@ -350,7 +350,7 @@ export const ToolDesc = () => {
                 </li>
             </ul>
 
-            <p>If you are looking for free Grammarly alternatives, SmallSEOTools.com have the best grammar checker option. You can use this sentence structure checker free utility to proofread as many textual files as you desire without facing any limitations.</p>
+            {/* <p>If you are looking for free Grammarly alternatives, This Tool is.com have the best grammar checker option. You can use this sentence structure checker free utility to proofread as many textual files as you desire without facing any limitations.</p> */}
         </div>
     )
 }

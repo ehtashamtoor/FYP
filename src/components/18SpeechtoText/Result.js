@@ -1,66 +1,314 @@
-import React from 'react'
-import styles from './SpeechtoText.module.css'
+import React, { useEffect, useState } from "react";
+import styles from "./SpeechtoText.module.css";
+import SpeechRecognition, {
+  useSpeechRecognition,
+} from "react-speech-recognition";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+import Tippy from "@tippyjs/react";
+import "tippy.js/dist/tippy.css";
 
-export const Result = () => {
-    return (
-        <>
-            <div className="col-md-12 output_section d-none">
-                <div className={`bg-white p-md-2 p-0 mt-3 ${styles.bod1}`}>
-                    <div className={`d-flex p-3 justify-content-md-between justify-content-center align-items-center flex-wrap ${styles.bod1} pr-3`} style={{ pointerEvents: 'auto', opacity: 1 }}>
-                        <div className="d-flex justify-content-start justify-content-center align-items-center flex-wrap">
+export const Result = ({ language }) => {
+  const [isListening, setIsListening] = useState(false);
+  const [selectedLanguage, setSelectedLanguage] = useState(language);
+  let [isClear, setisClear] = useState(false);
+  const [timer, setTimer] = useState(0);
+  const [isBold, setisBold] = useState(false);
+  const [isItalic, setisItalic] = useState(false);
+  const [isUnderline, setisUnderline] = useState(false);
+  let [isCopy, setisCopy] = useState(false);
+  const {
+    transcript,
+    isListening: listening,
+    resetTranscript,
+    browserSupportsSpeechRecognition,
+  } = useSpeechRecognition();
 
-                            <select className={`speaking_lang ${styles.p_item} ${styles.bod1}`} id="select_language" name="speaking_lang">
-                                <option value={0}>Afrikaans</option><option value="am-ET">አማርኛ</option><option value="az-AZ">Azərbaycanca</option><option value="bn-BD">বাংলা</option><option value="id-ID">Bahasa Indonesia</option><option value="ms-MY">Bahasa Melayu</option><option value="ca-ES">Català</option><option value="cs-CZ">Čeština</option><option value="da-DK">Dansk</option><option value="de-DE">Deutsch</option><option value="en-US" selected="selected">English (US)</option><option value="es-AR">Español</option><option value="eu-ES">Euskara</option><option value="fil-PH">Filipino</option><option value="fr-FR">Français</option><option value="jv-ID">Basa Jawa</option><option value="gl-ES">Galego</option><option value="gu-IN">ગુજરાતી</option><option value="hr-HR">Hrvatski</option><option value="zu-ZA">IsiZulu</option><option value="is-IS">Íslenska</option><option value="it-IT">Italiano</option><option value="kn-IN">ಕನ್ನಡ</option><option value="km-KH">ភាសាខ្មែរ</option><option value="lv-LV">Latviešu</option><option value="lt-LT">Lietuvių</option><option value="ml-IN">മലയാളം</option><option value="mr-IN">मराठी</option><option value="hu-HU">Magyar</option><option value="lo-LA">ລາວ</option><option value="nl-NL">Nederlands</option><option value="ne-NP">नेपाली भाषा</option><option value="nb-NO">Norsk bokmål</option><option value="pl-PL">Polski</option><option value="pt-PT">Português</option><option value="ro-RO">Română</option><option value="si-LK">සිංහල</option><option value="sl-SI">Slovenščina</option><option value="su-ID">Basa Sunda</option><option value="sk-SK">Slovenčina</option><option value="fi-FI">Suomi</option><option value="sv-SE">Svenska</option><option value="sw-KE">Kiswahili</option><option value="ka-GE">ქართული</option><option value="hy-AM">Հայերեն</option><option value="ta-IN">தமிழ்</option><option value="te-IN">తెలుగు</option><option value="vi-VN">Tiếng Việt</option><option value="tr-TR">Türkçe</option><option value="ur-PK">اُردُو</option><option value="el-GR">Ελληνικά</option><option value="bg-BG">български</option><option value="ru-RU">Pусский</option><option value="sr-RS">Српски</option><option value="uk-UA">Українська</option><option value="ko-KR">한국어</option><option value="cmn-Hans-CN">中文</option><option value="ja-JP">日本語</option><option value="hi-IN">हिन्दी</option><option value="th-TH">ภาษาไทย</option>
-                            </select>
+  const [FullTranscript, setFullTranscript] = useState("");
 
-                            <div id="download_txt" className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}>
-                                <img className={`${styles.down_icon} img-fluid`} src="https://smallseotools.com/webimages/ar_download.svg" alt="downloadIcon" />
-                                <span id="download-text" style={{ marginTop: '3px' }}>Download</span>
-                            </div>
+  useEffect(() => {
+    let interval;
+    if (isListening) {
+      interval = setInterval(() => {
+        setTimer((prevTimer) => prevTimer + 1);
+      }, 1000);
+    } else {
+      clearInterval(interval);
+    }
+    return () => clearInterval(interval);
+  }, [isListening]);
 
-                            <div className={`${styles.p_item} ${styles.bod1} p-2 d-flex align-items-center justify-content-center `}>
-                                <img className={`${styles.spt_copy} img-fluid`} src="https://smallseotools.com/webimages/spt_copy.svg" alt="download-icon" />
-                                <span id="copy-text">Copy to clipboard</span>
-                            </div>
-                        </div>
+  const formatTime = (time) => {
+    const minutes = Math.floor(time / 60);
+    const seconds = time % 60;
+    return `${minutes.toString().padStart(2, "0")}:${seconds
+      .toString()
+      .padStart(2, "0")}`;
+  };
 
-                        <div className="d-flex justify-content-center align-items-center mt-md-0 mt-3">
-                            <div className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}>
-                                <img className={`${styles.spt_actionBtn}`} src="https://smallseotools.com/webimages/bold.svg" alt="bold" />
-                            </div>
-                            <div className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}>
-                                <img className={`${styles.spt_actionBtn}`} src="https://smallseotools.com/webimages/italic.svg" alt="bold" />
-                            </div>
-                            <div className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}>
-                                <img className={`${styles.spt_actionBtn}`} src="https://smallseotools.com/webimages/underLine.svg" alt="bold" />
-                            </div>
-                            <div className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}>
-                                <img className={`${styles.spt_actionBtn}`} src="https://smallseotools.com/webimages/clear_format.svg" alt="bold" />
-                            </div>
-                        </div>
-                    </div>
+  useEffect(() => {
+    // Start listening when the component mounts
+    setIsListening(true);
+    SpeechRecognition.startListening({
+      continuous: true,
+      language: selectedLanguage,
+    });
+  }, [SpeechRecognition.startListening, selectedLanguage]);
 
-                    <hr />
+  const handleListening = () => {
+    // alert(isListening);
+    if (isListening) {
+      setIsListening(false);
+      SpeechRecognition.stopListening();
+    } else {
+      setIsListening(true);
+      SpeechRecognition.startListening({ continuous: true });
+    }
+  };
 
-                    <div className="row">
-                        <div className="col-12 d-flex flex-column justify-content-center align-items-center ">
-                            <div name="result" contentEditable="true" className={`${styles.result} form-control textEditor bg-white bod1 spt_result`}>Hello how are you hello </div>
+  const clearTranscript = () => {
+    resetTranscript();
+  };
 
-                            <div className={`${styles.start_stop_recording} ${styles.bod1}`} >
-                                <div className="d-flex flex-column align-items-start justify-content-center mx-4">
-                                    <div id="rec_time" className={`rec_time ${styles.f18} fw-bold`}>00:05</div>
-                                    <div id="rec_status" className={`${styles.recording}`}>Stopped...</div>
-                                </div>
-                                <button className={`btn btn-danger ml-4 ${styles.btn_paused} ${styles.ss_recording}`}>
-                                    <span className={`${styles.status_icon} ${styles.paused_icon}`} />
-                                    <span id="rec_btnText">Resume Recording</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+  // download txt  file
+  const DownloadtxtFile = (text, e) => {
+    if (transcript === "") {
+      return toast.error("Nothing to download", {
+        style: { background: "#EA5050", color: "white", height: "40px" },
+        hideProgressBar: true,
+        closeOnClick: true,
+        pauseOnHover: true,
+        type: "warning",
+      });
+    }
+    const BlobObj = new Blob([text], { type: "text/plain" });
+
+    const downloadURL = window.URL.createObjectURL(BlobObj);
+
+    e.currentTarget.download = "SpeechToText";
+    e.currentTarget.href = downloadURL;
+  };
+
+  // handles copy to clipboard
+  const handleCopy = (text) => {
+    if (transcript === "") {
+      return toast.error("Nothing to copy", {
+        style: { background: "#EA5050", color: "white", height: "40px" },
+        hideProgressBar: true,
+        closeOnClick: true,
+        pauseOnHover: true,
+        type: "warning",
+      });
+    }
+    // console.log(txttoCopy);
+    copyTextToClipboard(text)
+      .then(() => {
+        setisCopy(true);
+        setTimeout(() => {
+          setisCopy(false);
+        }, 1500);
+      })
+      .catch((err) => {
+        console.log(err);
+      });
+  };
+
+  async function copyTextToClipboard(text) {
+    if ("clipboard" in navigator) {
+      return await navigator.clipboard.writeText(text);
+    } else {
+      return document.execCommand("copy", true, text);
+    }
+  }
+
+  if (!browserSupportsSpeechRecognition)
+    return <h1>Oops! Your browser is not supported. Please update it!</h1>;
+  return (
+    <>
+      <div className="col-md-12 output_section">
+        <ToastContainer />
+        <div className={`bg-white p-md-2 p-0 mt-3 ${styles.bod1}`}>
+          <div
+            className={`d-flex p-3 justify-content-md-between justify-content-center align-items-center flex-wrap ${styles.bod1} pr-3`}
+            style={{ pointerEvents: "auto", opacity: 1 }}
+          >
+            <div className="d-flex justify-content-start justify-content-center align-items-center flex-wrap">
+              <select
+                className={`${styles.p_item} ${styles.bod1}`}
+                id="speaking_lang"
+                name="speaking_lang"
+                value={selectedLanguage}
+                onChange={(e) => {
+                  setSelectedLanguage(e.target.value);
+                }}
+              >
+                <option value="en-US" selected="selected">
+                  English (US)
+                </option>
+                <option value="ur-PK" selected="selected">
+                  Urdu
+                </option>
+                <option value="ar-SA" selected="selected">
+                  Arabic
+                </option>
+              </select>
+              <div
+                id="download_txt"
+                className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}
+              >
+                <a
+                  className="d-flex align-items-center justify-content-center"
+                  onClick={(e) => {
+                    DownloadtxtFile(transcript, e);
+                  }}
+                >
+                  <img
+                    className={`${styles.down_icon} img-fluid`}
+                    src="https://smallseotools.com/webimages/ar_download.svg"
+                    alt="downloadIcon"
+                  />
+                  <span className="text-black" style={{ marginTop: "3px" }}>
+                    Download
+                  </span>
+                </a>
+              </div>
+              <div
+                className={`${styles.p_item} ${styles.bod1} p-2 d-flex align-items-center justify-content-center `}
+                onClick={() => {
+                  handleCopy(transcript);
+                }}
+              >
+                <Tippy
+                  content={isCopy ? "Copied" : "Copy to Clipboard"}
+                  hideOnClick={false}
+                >
+                  <span>
+                    <img
+                      className={`${styles.spt_copy} img-fluid`}
+                      src="https://smallseotools.com/webimages/spt_copy.svg"
+                      alt="copyText"
+                    />
+                    <span id="copy-text">Copy to clipboard</span>
+                  </span>
+                </Tippy>
+              </div>
             </div>
 
-        </>
-    )
-}
+            <div className="d-flex justify-content-center align-items-center mt-md-0 mt-3">
+              <div
+                className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}
+                onClick={() => {
+                  setisBold((prev) => !prev);
+                }}
+              >
+                <Tippy content={isBold ? "unbold" : "Bold"} hideOnClick={false}>
+                  <img
+                    className={`${styles.spt_actionBtn}`}
+                    src="https://smallseotools.com/webimages/bold.svg"
+                    alt="bold"
+                  />
+                </Tippy>
+              </div>
+              <div
+                className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}
+                onClick={() => {
+                  setisItalic((prev) => !prev);
+                }}
+              >
+                <Tippy
+                  content={isItalic ? "unItalic" : "italic"}
+                  hideOnClick={false}
+                >
+                  <img
+                    className={`${styles.spt_actionBtn}`}
+                    src="https://smallseotools.com/webimages/italic.svg"
+                    alt="italic"
+                  />
+                </Tippy>
+              </div>
+              <div
+                className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}
+                onClick={() => {
+                  setisUnderline((prev) => !prev);
+                }}
+              >
+                <Tippy
+                  content={isUnderline ? "" : "underline"}
+                  hideOnClick={false}
+                >
+                  <img
+                    className={`${styles.spt_actionBtn}`}
+                    src="https://smallseotools.com/webimages/underLine.svg"
+                    alt="underline"
+                  />
+                </Tippy>
+              </div>
+              <div
+                className={`${styles.p_item} ${styles.bod1} d-flex align-items-center justify-content-center`}
+                onClick={() => {
+                  clearTranscript();
+                }}
+              >
+                <Tippy
+                  content={isClear ? "Cleared" : "Clear?"}
+                  hideOnClick={false}
+                >
+                  <img
+                    className={`${styles.spt_actionBtn}`}
+                    src="https://smallseotools.com/webimages/clear_format.svg"
+                    alt="bold"
+                  />
+                </Tippy>
+              </div>
+            </div>
+          </div>
+
+          <hr />
+
+          <div className="row">
+            <div className="col-12 d-flex flex-column justify-content-center align-items-center ">
+              <div
+                name="result"
+                // contentEditable="true"
+                className={`${styles.result} ${
+                  isBold ? "fw-bold" : "fw-normal"
+                } ${isItalic ? "fst-italic" : "fst-normal"} ${
+                  isUnderline
+                    ? "text-decoration-underline"
+                    : "text-decoration-normal"
+                } form-control textEditor bg-white bod1 spt_result`}
+              >
+                {transcript}
+              </div>
+
+              <div className={`${styles.start_stop_recording} ${styles.bod1}`}>
+                <div className="d-flex flex-column align-items-start justify-content-center mx-4">
+                  <div
+                    id="rec_time"
+                    className={`rec_time ${styles.f18} fw-bold`}
+                  >
+                    {formatTime(timer)}
+                  </div>
+                  <div id="rec_status" className={`${styles.recording}`}>
+                    {isListening ? "Listening..." : "Stopped..."}
+                  </div>
+                </div>
+                <button
+                  className={`btn btn-danger ml-4 ${styles.btn_paused} ${styles.ss_recording}`}
+                  onClick={() => {
+                    handleListening();
+                  }}
+                >
+                  <span className={`${styles.status_icon} `} />
+                  <span id="rec_btnText">
+                    {isListening ? "Stop Recording" : "Resume Recording"}
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+};
