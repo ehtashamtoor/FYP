@@ -7,6 +7,7 @@ const EngtoEng = require("./routers/11EngtoEngRoute");
 const smallText = require("./routers/15SmallTextRoute");
 const reverseText = require("./routers/17ReverseTextRoute");
 const SpellChecker = require("./routers/5SpellCheckRoute");
+const TxtToSpeech = require("./routers/13TextToSpeech");
 
 // const connectDB = require('./config/db')
 
@@ -27,6 +28,7 @@ app.get("/", (req, res) => {
 app.use("/wordcounter", wordCounter);
 app.use("/rewrite", rewrite);
 app.use("/md5", Md5Gen);
+app.use("/text-to-speech", TxtToSpeech);
 
 app.use("/engtoeng", EngtoEng);
 app.use("/smallText", smallText);
