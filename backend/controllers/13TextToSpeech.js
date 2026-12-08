@@ -14,10 +14,10 @@ const getResult = async (req, res) => {
 //   const options = {
 //     method: "POST",
 //     url: "https://voicerss-text-to-speech.p.rapidapi.com/",
-//     params: { key: "4d6feac7c2ab4e28b8e479b470562f7abb" },
+//     params: { key: process.env.VOICERSS_KEY },
 //     headers: {
 //       "content-type": "application/x-www-form-urlencoded",
-//       "X-RapidAPI-Key": "6716fd4971msh5f1ad7b5ba87dd6p136f49jsnb152367a48eb",
+//       "X-RapidAPI-Key": process.env.RAPIDAPI_KEY,
 //       "X-RapidAPI-Host": "voicerss-text-to-speech.p.rapidapi.com",
 //     },
 //     data: encodedParams,
