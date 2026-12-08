@@ -1,5 +1,10 @@
 
+var path = require('path');
 var SpellChecker = require('simple-spellchecker');
+
+// Bundled, pre-extracted dictionary: the library would otherwise unzip into
+// node_modules at runtime, which is read-only on Vercel.
+const DICTIONARIES_DIR = path.join(__dirname, '..', 'dictionaries');
 
 const getResult = (req, res) => {
 
@@ -13,7 +18,7 @@ const getResult = (req, res) => {
 
     let WordsCorrection = [];
 
-    SpellChecker.getDictionary("en-GB", (err, dictionary) => {
+    SpellChecker.getDictionary("en-GB", DICTIONARIES_DIR, (err, dictionary) => {
 
         text.map((word, i) => {
             let correction;
